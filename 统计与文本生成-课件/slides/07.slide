@@ -5,7 +5,7 @@
 
     <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 20 }}>
         <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>二 ｜ 自主尝试：凭感觉投</Text>
-        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>8 分钟</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>5 分半</Text>
     </Box>
 
     <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>

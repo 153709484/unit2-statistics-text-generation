@@ -9,7 +9,7 @@
     </Box>
 
     <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
-        四十五分钟，六段，每段只做一件事
+        四十分钟，六段，每段只做一件事
     </Text>
 
     <Box style={{ position: 'relative', marginTop: 34, height: 128 }}>
