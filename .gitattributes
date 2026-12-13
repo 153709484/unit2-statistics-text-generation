@@ -1,0 +1,5 @@
+# 二进制文档：不做换行转换、不做文本 diff
+*.docx  binary
+*.pptx  binary
+*.xmind binary
+*.pdf   binary
