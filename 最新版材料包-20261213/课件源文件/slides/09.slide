@@ -35,7 +35,7 @@
                         <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1B242D', marginTop: 2 }}>12 次</Text>
                     </Box>
                     <Box>
-                        <Text style={{ fontSize: 16, color: '#5B7288' }}>P(深|山)</Text>
+                        <Text style={{ fontSize: 16, color: '#5B7288' }}>「山」后接它的概率</Text>
                         <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1B242D', marginTop: 2 }}>40%</Text>
                     </Box>
                     <Box>

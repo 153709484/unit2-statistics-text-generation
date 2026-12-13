@@ -661,7 +661,7 @@ class Room {
   }
 
   exportRows() {
-    const rows = [['轮次', '前字', '候选字', '班级票数', '占比', '语料共现次数', 'P(字|前字)', '是否落屏', '当前句子', '时间']];
+    const rows = [['轮次', '前字', '候选字', '班级票数', '占比', '语料共现次数', '接字概率', '是否落屏', '当前句子', '时间']];
     for (const h of this.history) {
       for (const c of h.candidates) {
         rows.push([

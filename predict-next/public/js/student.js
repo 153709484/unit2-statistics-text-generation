@@ -275,7 +275,7 @@
     const pct = Math.min(100, (it.p || 0) * 100);
     $('magStat').innerHTML =
       '<div class="row"><span>本轮共现</span><b>' + (it.zero ? '未出现' : it.c + ' 次') + '</b></div>' +
-      '<div class="row"><span>P(' + CL.esc(it.ch) + '|' + CL.esc(prev) + ')</span><b>' +
+      '<div class="row"><span>「' + CL.esc(prev) + '」后接它的概率</span><b>' +
       (it.zero ? '0%' : pct.toFixed(0) + '%') + '</b></div>' +
       '<div class="pbar"><i style="width:' + pct.toFixed(1) + '%"></i></div>' +
       '<div class="row"><span>候选排名</span><b>' + it.rank + ' / ' + total + '</b></div>' +

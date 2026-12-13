@@ -142,7 +142,7 @@
       html += '<div class="bars-more">另有 ' + (rows.length - limit) + ' 个候选字未显示（票数很低）</div>';
     }
     html +=
-      '</div><div class="bars-legend"><span><i class="lg-votes"></i>班级票数</span><span><i class="lg-prob"></i>语料概率 P(字|前字)</span></div>';
+      '</div><div class="bars-legend"><span><i class="lg-votes"></i>班级票数</span><span><i class="lg-prob"></i>语料概率</span></div>';
     el.innerHTML = html;
     // 依次生长
     const items = [...el.querySelectorAll('.bar-votes, .bar-prob')];
