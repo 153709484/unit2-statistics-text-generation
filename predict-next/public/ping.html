@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>网络自检 · 预测下一个字</title>
+  <style>
+    html, body { height: 100%; margin: 0; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: #f2f5fb; }
+    .box { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; text-align: center; }
+    .ok { width: 84px; height: 84px; border-radius: 50%; background: #e6f7ee; color: #129a5a; display: flex; align-items: center; justify-content: center; font-size: 44px; font-weight: 900; }
+    h1 { font-size: 20px; margin: 0; color: #1b2233; }
+    p { margin: 0; color: #6b7488; font-size: 14px; line-height: 1.7; max-width: 30ch; }
+    .bad { background: #fff1e6; color: #c2410c; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="ok" id="icon">…</div>
+    <h1 id="title">正在上报…</h1>
+    <p id="tip">这台机器正在向教师机报告"我连通了"。</p>
+  </div>
+  <script src="/js/sse.js"></script>
+  <script>
+    (function () {
+      var code = '__CODE__';
+      var name = new URLSearchParams(location.search).get('name') || '';
+      window.NCV.post('/api/net/hit', { code: code, name: name }).then(function (r) {
+        var icon = document.getElementById('icon');
+        var title = document.getElementById('title');
+        var tip = document.getElementById('tip');
+        if (r.ok) {
+          icon.textContent = '✓';
+          title.textContent = '这台机器已连通';
+          tip.textContent = '可以关闭本页，回到课堂页面。教师机已经看到你了。';
+        } else {
+          icon.textContent = '!';
+          icon.className = 'ok bad';
+          title.textContent = '上报失败';
+          tip.textContent = '自检码可能已过期，请让老师重新生成一次。';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

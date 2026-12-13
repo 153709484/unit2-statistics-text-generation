@@ -1,0 +1,78 @@
+/* public/css/solo.css — 单机练习页（自己造一句） */
+:root {
+  --bg: #f4f9fb; --ink: #1b242d; --ink2: #3e4e5d; --muted: #5b7288;
+  --line: #d8e0ea; --brand: #2f56d6; --accent: #78626e; --gold: #b8860b;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.solo { max-width: 860px; margin: 0 auto; padding: 28px 20px 40px; }
+
+.solo-head h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: 1px; }
+.solo-head .sub { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.solo-head .back { display: inline-block; margin-top: 10px; color: var(--brand); font-size: 13px; text-decoration: none; }
+.solo-head .back:hover { text-decoration: underline; }
+
+.bar { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-end; margin: 22px 0 14px; }
+.bar label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--muted); }
+.bar select, .bar input {
+  font-size: 15px; padding: 8px 10px; border: 1px solid var(--line);
+  border-radius: 8px; background: #fff; color: var(--ink); min-width: 150px;
+}
+
+.btn { font-size: 14px; padding: 9px 18px; border-radius: 9px; cursor: pointer; border: 1px solid var(--line); background: #fff; color: var(--ink2); }
+.btn.ghost:hover { border-color: var(--brand); color: var(--brand); }
+.btn.ok { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.btn.ok:hover { filter: brightness(1.08); }
+
+.sentence-wrap { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 22px 20px 26px; }
+.sentence {
+  font-family: "华文楷体", "KaiTi", "STKaiti", serif;
+  font-size: 34px; line-height: 1.7; letter-spacing: 4px; min-height: 56px;
+  display: flex; flex-wrap: wrap; gap: 4px 2px;
+}
+.sentence .w { position: relative; display: inline-block; text-align: center; padding: 0 2px; }
+.sentence .w .s {
+  position: absolute; left: 0; right: 0; bottom: -18px;
+  font-size: 12px; font-family: "Microsoft YaHei", sans-serif;
+  font-weight: 700; color: var(--gold); letter-spacing: 0;
+}
+.sentence .w .s.lv1 { color: #a0a8b4; }
+.hint { margin-top: 22px; font-size: 13px; color: var(--muted); }
+
+.level { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 18px 0 12px; font-size: 14px; color: var(--muted); }
+.level .lv { font-size: 14px; padding: 7px 16px; border-radius: 9px; cursor: pointer; border: 1px solid var(--line); background: #fff; color: var(--ink2); }
+.level .lv.on { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.level .lv-tip { font-size: 12px; color: var(--muted); }
+
+.cloudwrap { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 10px 6px; }
+.cloud { height: 300px; position: relative; overflow: hidden; }
+.cloud .wc-word {
+  position: absolute; border: 0; background: none; cursor: pointer; padding: 2px 4px;
+  font-family: "华文楷体", "KaiTi", serif; font-weight: 900; line-height: 1;
+  transition: transform .12s ease, color .12s ease;
+}
+.cloud .wc-word:hover { transform: scale(1.08); }
+.cloud .wc-word.is-zero { opacity: .55; }
+.cloud .wc-word.picked { outline: 2px solid var(--accent); border-radius: 6px; }
+.cloud-tip { font-size: 12px; color: var(--muted); text-align: center; padding: 4px 0 6px; }
+
+
+
+.pending { display: none; align-items: center; gap: 12px; flex-wrap: wrap; margin: 16px 0 6px; padding: 14px 16px; background: #fff; border: 1px dashed var(--accent); border-radius: 12px; }
+.pending.on { display: flex; }
+.pending .p-text { font-size: 15px; color: var(--ink2); }
+.pending .p-text b { font-family: "华文楷体", "KaiTi", serif; font-size: 24px; color: var(--accent); margin: 0 2px; }
+
+.note { font-size: 13px; color: var(--muted); line-height: 1.7; margin-top: 8px; min-height: 20px; }
+.note b { color: var(--gold); }
+
+.solo-foot { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); line-height: 1.7; }
+
+@media (max-width: 560px) {
+  .sentence { font-size: 26px; }
+  

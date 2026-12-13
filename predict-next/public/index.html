@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>预测下一个字 · 课堂投票</title>
+  <link rel="stylesheet" href="/css/base.css" />
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background:
+        radial-gradient(1000px 420px at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 62%),
+        var(--bg);
+    }
+    .wrap { width: min(760px, 100%); }
+    .title { font-size: 30px; font-weight: 900; letter-spacing: 2px; margin: 0 0 6px; }
+    .sub { color: var(--muted); font-size: 14px; line-height: 1.8; margin: 0 0 22px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+    .role {
+      display: block;
+      padding: 18px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      transition: transform .14s ease, box-shadow .14s ease, border-color .14s ease;
+      color: inherit;
+    }
+    .role:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); border-color: #c9d4ee; }
+    .role b { display: block; font-size: 17px; margin-bottom: 6px; }
+    .role span { font-size: 13px; color: var(--muted); line-height: 1.7; display: block; }
+    .role .tag { display: inline-block; font-size: 11px; font-weight: 800; color: var(--brand); background: var(--brand-soft); border-radius: 999px; padding: 2px 8px; margin-bottom: 8px; }
+    .note { margin-top: 18px; font-size: 12.5px; color: var(--muted); line-height: 1.9; }
+    code { background: #eef1f8; border-radius: 5px; padding: 1px 5px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1 class="title">预测下一个字</h1>
+    <p class="sub">
+      教材第二单元《文本的智能生成》第 6 课配套活动：全班一起用"相邻字词统计"预测下一个字。
+    </p>
+    <div class="grid">
+      <a class="role" href="/s">
+        <div class="tag">学生</div>
+        <b>进入课堂</b>
+        <span>看到词云，点一个字投票。猜中会有烟花。</span>
+      </a>
+      <a class="role" href="/host">
+        <div class="tag">老师</div>
+        <b>主持控制台</b>
+        <span>开始本轮、确认落屏、看票型。需要带口令的链接。</span>
+      </a>
+      <a class="role" href="/screen">
+        <div class="tag">投屏</div>
+        <b>纯投屏页</b>
+        <span>双屏时单独开一个窗口，只显示句子与图表。</span>
+      </a>
+    </div>
+    <div class="note">
+      主持端完整地址形如 <code>http://127.0.0.1:8080/host?t=ABC123</code>，口令在启动窗口里。
+      学生只需要 <code>http://教师机IP:8080/s</code>，或直接扫码。
+    </div>
+  </div>
+</body>
+</html>

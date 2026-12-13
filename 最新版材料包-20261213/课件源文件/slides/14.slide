@@ -1,0 +1,52 @@
+// 14 对比页 · 双栏并排（它做的事 / 学习要做的事）
+// blocks: [标题] [左栏 60-600] [右栏 640-1180] [结论条 y570-630]
+// decor: 辅底块 × 右栏（语义：学习一侧）/ 两侧标签
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 18 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>五 ｜ 归纳建构：一处最容易讲歪的地方</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>语料：10 句五言，全课未变</Text>
+    </Box>
+
+    <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        这一节课，变的只有那句话
+    </Text>
+
+    <Box style={{ flexDirection: 'row', gap: 40, marginTop: 32 }}>
+
+        <Box style={{ width: 540, border: '1px solid #D2DFE4', padding: '28px 32px', borderRadius: 4 }}>
+            <Text style={{ fontSize: 18, color: '#5B7288', letterSpacing: 1 }}>它做的事</Text>
+            <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#3E4E5D', lineHeight: 1.5, marginTop: 16, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+                每一轮，都从同一张表重新查
+            </Text>
+            <Text style={{ fontSize: 20, color: '#5B7288', lineHeight: 1.75, marginTop: 16 }}>
+                语料原样，表也原样。它给出的，是这一轮的新组合。
+            </Text>
+        </Box>
+
+        <Box style={{ width: 540, background: '#DDEFF6', padding: '28px 32px', borderRadius: 4 }}>
+            <Text style={{ fontSize: 18, color: '#5B7288', letterSpacing: 1 }}>学习要做的事</Text>
+            <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.5, marginTop: 16, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+                改动那张表
+            </Text>
+            <Text style={{ fontSize: 20, color: '#3E4E5D', lineHeight: 1.75, marginTop: 16 }}>
+                表里的次数一变，下一轮查到的就不同。这一步，要等训练。
+            </Text>
+        </Box>
+
+    </Box>
+
+    <Box style={{ flex: 1 }} />
+
+    <Box style={{ background: '#DDEFF6', padding: '18px 24px', borderRadius: 4 }}>
+        <Text style={{ fontSize: 22, color: '#1B242D', lineHeight: 1.5 }}>
+            <span style={{ fontWeight: 'bold' }}>生成</span>，是查表；<span style={{ fontWeight: 'bold', color: '#78626E' }}>学习</span>，是改表。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>14 / 17</Text>
+    </Box>
+
+</Slide>

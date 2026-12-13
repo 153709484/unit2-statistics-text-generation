@@ -1,0 +1,45 @@
+// 14 揭底页 · 单点聚焦（hero，全课情绪落点）
+// blocks: [上方长成的句子] [主句 中部] [落点 底部]
+// decor: 辅底大圆 × 右下出血 / 细线弧 × 左上 / 五个字（内容＝母题闭环）
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{
+        position: 'absolute', right: -220, bottom: -240, width: 760, height: 760,
+        background: '#DDEFF6', borderRadius: '50%', zIndex: 0,
+    }} />
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', zIndex: 1 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>六 ｜ 总结提升：最后一句</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>学案第 12 题</Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 18, marginTop: 40, zIndex: 1 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288' }}>你们接出来的句子</Text>
+        <Text style={{ fontSize: 48, color: '#5B7288', letterSpacing: 12, fontFamily: '"华文楷体", "KaiTi", serif' }}>
+            山深水流远
+        </Text>
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', zIndex: 1 }}>
+        <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.5, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+            那个一直在接字的机器，
+            <br />
+            <span style={{ color: '#78626E' }}>就坐在你们中间。</span>
+        </Text>
+    </Box>
+
+    <Box style={{ zIndex: 1 }}>
+        <Box style={{ width: 96, height: 4, background: '#3E4E5D', marginBottom: 20 }} />
+        <Text style={{ fontSize: 24, color: '#3E4E5D', lineHeight: 1.7 }}>
+            你脑子里那句"哪个字更可能"，本来就是一份概率。
+            <br />
+            全班加起来、票最多的那个被写进句子——你们合起来，就是那个生成器。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>15 / 17</Text>
+    </Box>
+
+</Slide>

@@ -1,0 +1,45 @@
+// 09 枢纽提问页 · 单点聚焦（hero，答案不在本页）
+// blocks: [页眉] [问题组 居中] [底部指令]
+// decor: 辅底有机块 × 左下出血 / 细线圈 × 右上 / 竖线 × 中轴（语义：猜与算两侧）
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{
+        position: 'absolute', left: -200, top: 380, width: 680, height: 680,
+        background: '#DDEFF6', borderRadius: '50%', zIndex: 0,
+    }} />
+    <Box style={{
+        position: 'absolute', right: -80, top: 80, width: 300, height: 300,
+        border: '1px solid #D2DFE4', borderRadius: '50%', zIndex: 0,
+    }} />
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', zIndex: 1 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>四 ｜ 迁移应用：全课只有一个枢纽</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>先答一句，不用写</Text>
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', zIndex: 1, paddingLeft: 60 }}>
+        <Text style={{ fontSize: 26, color: '#5B7288', lineHeight: 1.6 }}>
+            两轮投下来，你大概已经发现：投次数最多的那个，中的机会更大。
+        </Text>
+        <Text style={{ fontSize: 64, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.45, marginTop: 36, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+            那你这一投，
+            <br />
+            <span style={{ color: '#78626E' }}>是在猜，还是在算？</span>
+        </Text>
+        <Box style={{ width: 96, height: 4, background: '#3E4E5D', marginTop: 40 }} />
+    </Box>
+
+    <Box style={{ zIndex: 1, paddingLeft: 60 }}>
+        <Text style={{ fontSize: 22, color: '#3E4E5D', lineHeight: 1.7 }}>
+            这一问怎么答都算。先在心里答一句——
+            <br />
+            下一节，我们把它对上课本里的名字。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>10 / 17</Text>
+    </Box>
+
+</Slide>

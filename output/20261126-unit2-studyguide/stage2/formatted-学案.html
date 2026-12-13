@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="docx-page-size" content="A4">
+<title>学案：跟着六轮投票，把一句话接完</title>
+<style>
+:root {
+  --ff-body: "SimSun", "宋体", serif;
+  --ff-heading: "SimHei", "黑体", sans-serif;
+  --fs-title: 16pt;
+  --fs-core: 12pt;
+  --fs-h1: 12.5pt;
+  --fs-body: 11.5pt;
+  --fs-table: 9.5pt;
+  --fs-grid: 8.5pt;
+  --fs-small: 9.5pt;
+  --lh-body: 1.5;
+  --fw-bold: 700;
+  --fw-normal: 400;
+  --color-primary: #1B4B7A;
+  --color-text: #1A1A1A;
+  --color-muted: #5A6570;
+  --color-border: #9AA7B4;
+  --color-line: #B7C2CE;
+  --color-head-bg: #E8EEF4;
+  --color-core-bg: #F5F1E8;
+  --spacing-paragraph: 0.25em;
+  --spacing-section: 1.1em;
+  --spacing-cell: 3pt;
+  --cell-height: 0.68cm;
+  --grid-cell-height: 0.58cm;
+  --line-gap: 0.5cm;
+  --page-content-width: 17cm;
+  --margin-page: 1.8cm;
+}
+@page {
+  margin: var(--margin-page);
+  @bottom-right { content: counter(page) " / " counter(pages); }
+}
+body {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+  max-width: var(--page-content-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+p.doc-title {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-title);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+p.id-line {
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+p.lead {
+  font-size: var(--fs-small);
+  text-indent: 2em;
+  text-align: justify;
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+h1 {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-indent: 0;
+  text-align: left;
+  margin: var(--spacing-section) 0 var(--spacing-paragraph) 0;
+}
+p.tag {
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  text-indent: 0;
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+p {
+  font-size: var(--fs-body);
+  text-indent: 0;
+  text-align: left;
+  margin: 0 0 var(--spacing-paragraph) 0;
+  line-height: var(--lh-body);
+}
+p.q {
+  margin: var(--spacing-paragraph) 0 var(--spacing-paragraph) 0;
+  text-align: justify;
+}
+p.line {
+  border-bottom: 1px solid var(--color-line);
+  margin: 0 0 var(--line-gap) 0;
+  padding-bottom: 0.02cm;
+  height: 0.75cm;
+  text-indent: 0;
+}
+p.hint {
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  text-indent: 0;
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+th {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-table);
+  font-weight: var(--fw-bold);
+  background: var(--color-head-bg);
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-cell);
+  text-align: center;
+  line-height: var(--lh-body);
+}
+td {
+  font-size: var(--fs-table);
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-cell);
+  text-align: left;
+  vertical-align: middle;
+  height: var(--cell-height);
+  line-height: var(--lh-body);
+}
+td.c { text-align: center; }
+table.grid th { font-size: var(--fs-grid); }
+table.grid td {
+  font-size: var(--fs-grid);
+  height: var(--grid-cell-height);
+  text-align: center;
+}
+table.grid td.rowhead {
+  font-family: var(--ff-heading);
+  font-weight: var(--fw-bold);
+  background: var(--color-head-bg);
+}
+table.core {
+  background: var(--color-core-bg);
+  border: 1px solid var(--color-border);
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+table.core td {
+  border: none;
+  padding: 6pt 10pt;
+  text-align: center;
+  height: auto;
+}
+p.core-label {
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  margin: 0 0 2pt 0;
+}
+p.core-text {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-core);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<section role="body">
+
+<p class="doc-title">跟着六轮投票，把一句话接完</p>
+<p class="id-line">八年级信息科技 · 第二单元第 6 课《统计与文本生成》　班级＿＿＿　姓名＿＿＿　组号＿＿　分工：□读句员 □报字员 □记数员 □校对员</p>
+
+<p class="lead">这节课我们会一轮一轮投票，给一句话接字。每投完一轮，你在学案上写三行：我投了哪个字、凭什么投、落屏结果和我猜的一样吗。六轮投完，我们再回头审这句话。</p>
+
+<table class="core">
+<tbody>
+<tr>
+<td>
+<p class="core-label">这节课要回答的问题</p>
+<p class="core-text">机器替我们接出来的字，是猜对了，还是懂了？</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<h1>台阶一　第一次投，凭感觉</h1>
+<p class="tag">〔三连投 · 选项已经给好，先熟悉投票这个动作〕</p>
+
+<p class="q"><strong>1.</strong> 老师开三连投，30 秒内作答。</p>
+<table>
+<thead>
+<tr><th style="width:26%">前文</th><th>我投（打√）</th></tr>
+</thead>
+<tbody>
+<tr><td><p>小猫＿＿</p></td><td><p>□ 奔跑　□ 游泳　□ 飞翔</p></td></tr>
+<tr><td><p>小鱼＿＿</p></td><td><p>□ 奔跑　□ 游泳　□ 飞翔</p></td></tr>
+<tr><td><p>小鸟＿＿</p></td><td><p>□ 奔跑　□ 游泳　□ 飞翔</p></td></tr>
+</tbody>
+</table>
+
+<p class="q"><strong>2.</strong> 你投票的时候看的是什么？</p>
+<p>□ 选项本身　□ 脑子里的印象　□ 说不清，就是觉得对</p>
+<p>写一句你当时的心里话：</p>
+<p class="line">&nbsp;</p>
+
+<p class="q"><strong>3.</strong> 现在进词云。起始字是"山"，词云里哪个字看着最大？＿＿＿＿＿＿。其他字为什么有的大、有的小？</p>
+<p class="line">&nbsp;</p>
+
+<p class="q"><strong>4.</strong> 先别管表，也别问同桌。你投哪个字？＿＿＿＿＿＿。为什么？</p>
+<p class="line">&nbsp;</p>
+
+<h1>台阶二　投完才知道，我需要一张表</h1>
+<p class="tag">〔第 1 轮投票落屏 · 统计表这时才发〕</p>
+
+<p class="q"><strong>5.</strong> 落屏了。这一轮全班投了＿＿＿＿票，最高的是"＿"（＿＿票）。我投的字拿到＿＿票。</p>
+<p>我猜对了吗？　□ 对了　□ 错了。如果错了，错在哪儿：</p>
+<p class="line">&nbsp;</p>
+
+<p class="q"><strong>6.</strong> 现在才发这张表。只统计六个前字后面接过哪些字、各几次（最左一列是前字，其余各列是后字），没出现过写 0。</p>
+<table class="grid">
+<thead>
+<tr>
+<th style="width:10%">前字</th>
+<th>山</th><th>深</th><th>水</th><th>流</th><th>远</th><th>风</th><th>起</th><th>云</th><th>自</th>
+<th>闲</th><th>月</th><th>落</th><th>空</th><th>林</th><th>影</th><th>暗</th><th>声</th><th>随</th>
+</tr>
+</thead>
+<tbody>
+<tr><td class="rowhead">山</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class="rowhead">深</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class="rowhead">水</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class="rowhead">流</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class="rowhead">风</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class="rowhead">起</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+
+<p class="q"><strong>7.</strong> 对一下账。</p>
+<table>
+<thead>
+<tr><th style="width:34%">　</th><th style="width:33%">我投的字</th><th>得票最高的字</th></tr>
+</thead>
+<tbody>
+<tr><td><p>在表上是几次</p></td><td></td><td></td></tr>
+<tr><td><p>在"山"这一行排第几</p></td><td></td><td></td></tr>
+</tbody>
+</table>
+<p>两者对得上吗？　□ 对上了　□ 没对上</p>
+
+<p class="q"><strong>8.</strong> "山"这一行里，写 0 的格子占了大约几成？＿＿＿＿成。这说明"山"后面能接的字，是多是少？</p>
+<p class="line">&nbsp;</p>
+
+<p class="q"><strong>9.</strong> 先记一句（下一轮要用）：</p>
+<p class="line">&nbsp;</p>
+
+<h1>台阶三　第二轮，带着表去投</h1>
+<p class="tag">〔第 2 轮投票 · 同一个起始字，换一种依据〕</p>
+
+<p class="q"><strong>10.</strong> 还没投，先预测：这一轮最高票会是"＿"，因为表上它出现了＿＿次。</p>
+
+<p class="q"><strong>11.</strong> 投完再回来对：□ 预测对了　□ 预测错了。这一轮实际最高票是"＿"，＿＿票。</p>
+
+<p class="q"><strong>12.</strong> 两轮比一比：第 1 轮我凭＿＿＿＿＿＿投；第 2 轮我凭＿＿＿＿＿＿投。哪一轮心里更稳？</p>
+<p class="line">&nbsp;</p>
+
+<p class="q"><strong>13.</strong> 把票数算成概率。"水"后面一共接过＿＿次，其中"流"＿＿次，所以"流"的概率是＿＿÷＿＿＝＿＿％。</p>
+<p>写成分数就是＿＿＿＿。教材管这个过程叫"归一化"。</p>
+
+<p class="q"><strong>14.</strong> 机器为什么用概率，不用次数？想想看：如果语料从 10 句变成 1000 句，次数会怎样变？</p>
+<p class="line">&nbsp;</p>
+
+<p class="q"><strong>15.</strong> 先记一句（下一轮要用）：</p>
+<p class="line">&nbsp;</p>
+
+<h1>台阶四　把句子接下去，再回头看它</h1>
+<p class="tag">〔第 3～5 轮投票 · 句子一个字一个字长出来〕</p>
+
+<p class="q"><strong>16.</strong> 每轮落屏后，把句子抄进下面这一行。顺手记下你投了什么、全班投了什么。</p>
+<table>
+<thead>
+<tr><th style="width:12%">轮次</th><th style="width:26%">现在的句子</th><th style="width:16%">我投的字</th><th style="width:22%">最高票字／票数</th><th>我投对了吗</th></tr>
+</thead>
+<tbody>
+<tr><td class="c"><p>第 1 轮</p></td><td><p>山</p></td><td></td><td></td><td><p>□ 对　□ 错</p></td></tr>
+<tr><td class="c"><p>第 2 轮</p></td><td></td><td></td><td></td><td><p>□ 对　□ 错</p></td></tr>
+<tr><td class="c"><p>第 3 轮</p></td><td></td><td></td><td></td><td><p>□ 对　□ 错</p></td></tr>
+<tr><td class="c"><p>第 4 轮</p></td><td></td><td></td><td></td><td><p>□ 对　□ 错</p></td></tr>
+<tr><td class="c"><p>第 5 轮</p></td><td></td><td></td><td></td><td><p>□ 对　□ 错</p></td></tr>
+</tbody>
+</table>
+
+<p class="q"><strong>17.</strong> 接完了，从头读一遍整句。第一感觉是什么？（三个词就够）</p>
+<p class="line">&nbsp;</p>
+
+<p class="q"><strong>18.</strong> 别急着下结论，先找证据。三个角度各写一条，写你看到的具体地方。</p>
+<table>
+<thead>
+<tr><th style="width:32%">角度</th><th>我的证据</th></tr>
+</thead>
+<tbody>
+<tr><td><p>意思通不通</p></td><td><p>&nbsp;</p><p>&nbsp;</p></td></tr>
+<tr><td><p>读起来顺不顺</p></td><td><p>&nbsp;</p><p>&nbsp;</p></td></tr>
+<tr><td><p>像不像诗（对仗、押韵、意象）</p></td><td><p>&nbsp;</p><p>&nbsp;</p></td></tr>
+</tbody>
+</table>
+
+<p class="q"><strong>19.</strong> 换个起点试试。起始字改成"月"，词云要重新算吗？□ 要　□ 不用。为什么？</p>
+<p class="line">&nbsp;</p>
+<p>投一轮验证：我投"＿"，落屏最高票是"＿"。和"山"那一轮比，这次是不是好投一些？</p>
+<p class="line">&nbsp;</p>
+
+<p class="q"><strong>20.</strong> 两栏小结（各不超过 20 字）。</p>
+<table>
+<thead>
+<tr><th style="width:50%">它做到了</th><th>它没做到</th></tr>
+</thead>
+<tbody>
+<tr><td><p>&nbsp;</p><p>&nbsp;</p></td><td><p>&nbsp;</p><p>&nbsp;</p></td></tr>
+</tbody>
+</table>
+
+<h1>台阶五　下判断</h1>
+<p class="tag">〔投票停了 · 该说清"猜对"和"懂"的区别了〕</p>
+
+<p class="q"><strong>21.</strong> 我的立场：□ 它懂　□ 它不懂　□ 不好说。最硬的一条证据：</p>
+<p class="line">&nbsp;</p>
+
+<p class="q"><strong>22.</strong> 有人会说："接得这么顺，怎么不懂？"你怎么回他？</p>
+<p class="line">&nbsp;</p>
+<p class="line">&nbsp;</p>
+<p class="hint">卡住了？把"顺"和"懂"拆开看。顺是搭配得像，懂是知道这个字指的是什么。你能找到一个"很顺但不懂"的例子吗？</p>
+
+<p class="q"><strong>23.</strong> 生活里还有哪些东西，看着像懂，其实只是在统计？（手机输入法的联想、短视频推荐、导航预计到达时间）我举一个：</p>
+<p class="line">&nbsp;</p>
+
+<p class="q"><strong>24.</strong> 我还想问、但今天没解决的问题（留给下一课）：</p>
+<p class="line">&nbsp;</p>
+
+<h1>自评</h1>
+<table>
+<thead>
+<tr><th style="width:54%">我能……</th><th style="width:15%">★★★</th><th style="width:15%">★★</th><th style="width:16%">★</th></tr>
+</thead>
+<tbody>
+<tr><td><p>说清自己投票时到底凭的是什么</p></td><td></td><td></td><td></td></tr>
+<tr><td><p>把次数算成概率，并用它决定投哪个字</p></td><td></td><td></td><td></td></tr>
+<tr><td><p>用证据说清"顺"和"懂"的区别</p></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+
+<h1>课后</h1>
+<p>必做：把表里其余前字补全，算出"水"后面每个字的概率。</p>
+<p>选做：给《春晓》做同样一张表，再用同样的规则接一句，看看接出来像不像。</p>
+
+</section>
+</body>
+</html>

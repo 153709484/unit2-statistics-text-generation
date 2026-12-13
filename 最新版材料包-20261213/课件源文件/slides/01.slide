@@ -1,0 +1,49 @@
+// 01 封面 · hero
+// blocks: [左侧标题区 60-780] [右侧竖排字列 820-1220]
+// decor: 辅底有机块 × 右下贴边(出血) / 细线圆 × 左上 / 一句竖排字列（内容即装饰）
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'row', position: 'relative' }}>
+
+    <Box style={{
+        position: 'absolute', left: 700, top: 400, width: 760, height: 460,
+        background: '#DDEFF6', borderRadius: '320px 0px 0px 0px', zIndex: 0,
+    }} />
+    <Box style={{
+        position: 'absolute', left: -120, top: -140, width: 340, height: 340,
+        border: '1px solid #D2DFE4', borderRadius: '50%', zIndex: 0,
+    }} />
+
+    <Box style={{ width: 760, flexDirection: 'column', justifyContent: 'center', zIndex: 1 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2, marginBottom: 28 }}>
+            八年级 · 信息科技 · 第二单元第 6 课
+        </Text>
+        <Text style={{ fontSize: 64, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.18, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+            跟全班一起，
+            <br />
+            把一句话接下去
+        </Text>
+        <Box style={{ width: 96, height: 4, background: '#78626E', marginTop: 32, marginBottom: 28 }} />
+        <Text style={{ fontSize: 24, color: '#3E4E5D', lineHeight: 1.6 }}>
+            《统计与文本生成》——一人一票，一句话，
+            <br />
+            看它一个字一个字长出来。
+        </Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', marginTop: 40 }}>
+            40 分钟　｜　一张学案　｜　一个正在长大的句子
+        </Text>
+    </Box>
+
+    <Box style={{ width: 400, flexDirection: 'column', justifyContent: 'center', alignItems: 'flex-end', zIndex: 1 }}>
+        <Text style={{ fontSize: 76, color: '#5B7288', lineHeight: 1.32, fontFamily: '"华文楷体", "KaiTi", serif', letterSpacing: 8, textAlign: 'right' }}>
+            山
+            <br />
+            深
+            <br />
+            水
+            <br />
+            流
+            <br />
+            远
+        </Text>
+    </Box>
+
+</Slide>

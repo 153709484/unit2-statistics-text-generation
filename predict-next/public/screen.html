@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>预测下一个字 · 投屏</title>
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/board.css" />
+  <style>
+    html, body { height: 100%; overflow: hidden; background: #fff; }
+    .screen-wrap { height: 100vh; }
+    .board { border-radius: 0; border: 0; box-shadow: none; }
+  </style>
+</head>
+<body class="proj">
+  <div class="screen-wrap">
+    <section class="board" id="board">
+      <div class="board-head">
+        <div class="board-round">等待开始</div>
+        <div class="board-stats"></div>
+      </div>
+      <div class="board-sentence"></div>
+      <div class="board-stage"></div>
+      <div class="board-foot"></div>
+    </section>
+  </div>
+  <script src="/js/layout.js"></script>
+  <script src="/js/sse.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/board.js"></script>
+  <script src="/js/screen.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+// 09 迁移应用 · 左图右文（词云 + 悬停卡片：次数与概率只能从卡片读）
+// blocks: [词云面板 + 悬停卡片] [文字]
+// decor: 辅底面板 × 词云 / 强调边框 × 悬停卡片（语义：唯一的信息来源）
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 18 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>四 ｜ 迁移应用：先看再投</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>学案第 8 题</Text>
+    </Box>
+
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        投次数最多的那个，中的机会更大
+    </Text>
+
+    <Box style={{ flexDirection: 'row', flex: 1, gap: 48, marginTop: 28 }}>
+
+        <Box style={{ width: 540, flexDirection: 'column', justifyContent: 'center' }}>
+            <Box style={{ width: 540, height: 250, background: '#DDEFF6', position: 'relative', borderRadius: 4 }}>
+                <Text style={{ position: 'absolute', left: 24, top: 26, fontSize: 58, color: '#3E4E5D', fontFamily: '"华文楷体", "KaiTi", serif' }}>深</Text>
+                <Text style={{ position: 'absolute', left: 132, top: 54, fontSize: 55, color: '#3E4E5D', fontFamily: '"华文楷体", "KaiTi", serif' }}>声</Text>
+                <Text style={{ position: 'absolute', left: 244, top: 34, fontSize: 53, color: '#3E4E5D', fontFamily: '"华文楷体", "KaiTi", serif' }}>水</Text>
+                <Text style={{ position: 'absolute', left: 348, top: 66, fontSize: 51, color: '#3E4E5D', fontFamily: '"华文楷体", "KaiTi", serif' }}>远</Text>
+                <Text style={{ position: 'absolute', left: 64, top: 132, fontSize: 49, color: '#5B7288', fontFamily: '"华文楷体", "KaiTi", serif' }}>风</Text>
+                <Text style={{ position: 'absolute', left: 190, top: 146, fontSize: 48, color: '#9FB0BE', fontFamily: '"华文楷体", "KaiTi", serif' }}>月</Text>
+                <Text style={{ position: 'absolute', left: 300, top: 138, fontSize: 47, color: '#9FB0BE', fontFamily: '"华文楷体", "KaiTi", serif' }}>空</Text>
+                <Text style={{ position: 'absolute', left: 400, top: 150, fontSize: 46, color: '#9FB0BE', fontFamily: '"华文楷体", "KaiTi", serif' }}>林</Text>
+                <Text style={{ position: 'absolute', left: 24, top: 214, fontSize: 17, color: '#5B7288' }}>字都差不多大——画面不替你做判断</Text>
+            </Box>
+
+            <Box style={{ marginTop: 16, border: '2px solid #78626E', padding: '14px 18px', borderRadius: 4, background: '#FFFFFF' }}>
+                <Text style={{ fontSize: 18, color: '#78626E', letterSpacing: 1 }}>按住「深」时，屏幕上出现这张卡片</Text>
+                <Box style={{ flexDirection: 'row', marginTop: 10, gap: 24 }}>
+                    <Box>
+                        <Text style={{ fontSize: 16, color: '#5B7288' }}>本轮共现</Text>
+                        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1B242D', marginTop: 2 }}>12 次</Text>
+                    </Box>
+                    <Box>
+                        <Text style={{ fontSize: 16, color: '#5B7288' }}>P(深|山)</Text>
+                        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1B242D', marginTop: 2 }}>40%</Text>
+                    </Box>
+                    <Box>
+                        <Text style={{ fontSize: 16, color: '#5B7288' }}>候选排名</Text>
+                        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1B242D', marginTop: 2 }}>1 / 5</Text>
+                    </Box>
+                </Box>
+            </Box>
+        </Box>
+
+        <Box style={{ width: 560, flexDirection: 'column', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 24, color: '#3E4E5D', lineHeight: 1.75 }}>
+                句子已经长了一点。这一轮投之前，把候选字
+                <span style={{ color: '#1B242D', fontWeight: 'bold' }}>挨个按住看卡片</span>
+                ：跟过几次、概率多少、排第几。
+            </Text>
+            <Text style={{ fontSize: 24, color: '#3E4E5D', lineHeight: 1.75, marginTop: 18 }}>
+                词云里的字都差不多大，所以你们得自己读出数字，再决定投谁。
+            </Text>
+            <Box style={{ background: '#DDEFF6', padding: '18px 24px', marginTop: 28, borderRadius: 4 }}>
+                <Text style={{ fontSize: 22, color: '#1B242D', lineHeight: 1.6 }}>
+                    次数最多的那个字，中的机会更大——这个规律，是你们自己读出来的。
+                </Text>
+            </Box>
+            <Text style={{ fontSize: 18, color: '#5B7288', lineHeight: 1.7, marginTop: 18 }}>
+                学案第 8 题先勾一下：投次数最多的，中的机会更大——对，还是不对？
+            </Text>
+        </Box>
+
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>09 / 17</Text>
+    </Box>
+
+</Slide>

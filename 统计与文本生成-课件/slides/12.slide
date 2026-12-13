@@ -1,0 +1,54 @@
+// 11 概念页 · 细线表格（五个名字对号）
+// blocks: [标题] [表格 y150-520] [提醒条 y540-600]
+// decor: 表头辅底色 × 1 / 强调竖线 × 提醒条左（语义：唯一要记的一句）
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 18 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>五 ｜ 归纳建构：把动作对上名字</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>学案第 17 ～ 18 题</Text>
+    </Box>
+
+    <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        五个名字，对上你刚才的五个动作
+    </Text>
+
+    <Box style={{ height: 1, background: '#D2DFE4', marginTop: 24 }} />
+
+    <Table
+        style={{ width: '100%', height: 330, marginTop: 8 }}
+        defaultTextStyle={{ fontSize: 20, textAlign: 'left', color: '#1B242D' }}
+        defaultCellStyle={{
+            border: {
+                left: { width: 0, color: '#F4F9FB' },
+                right: { width: 0, color: '#F4F9FB' },
+                top: { width: 0, color: '#F4F9FB' },
+                bottom: { width: 1, color: '#D2DFE4' },
+            },
+        }}
+        cells={[
+            [
+                { text: '你刚才做的事', textStyle: { bold: true, color: '#5B7288', fontSize: 18 } },
+                { text: '课本上的名字', textStyle: { bold: true, color: '#5B7288', fontSize: 18 } },
+                { text: '哪一课', textStyle: { bold: true, color: '#5B7288', fontSize: 18 } },
+            ],
+            ['数一数这个字后面跟过哪些字', { text: '相邻字词共同出现的次数', textStyle: { bold: true, color: '#3E4E5D' } }, '第 6 课'],
+            ['把次数换成百分比', { text: '归一化', textStyle: { bold: true, color: '#3E4E5D' } }, '第 6 课'],
+            ['每次只挑最多的那一个', { text: '由前文预测后文', textStyle: { bold: true, color: '#3E4E5D' } }, '第 6 课'],
+            ['接完一个，再拿它接着猜', { text: '自回归模型（顺序生成）', textStyle: { bold: true, color: '#3E4E5D' } }, '第 12 课'],
+            ['大多数字后面是空的', { text: '共现表多数为 0', textStyle: { bold: true, color: '#3E4E5D' } }, '第 6 课'],
+        ]}
+    />
+
+    <Box style={{ flexDirection: 'row', gap: 0, marginTop: 12 }}>
+        <Box style={{ width: 3, background: '#78626E', marginRight: 16 }} />
+        <Text style={{ fontSize: 20, color: '#1B242D', lineHeight: 1.6 }}>
+            记住一句：屏幕上那些百分比，是程序替我们算的归一化。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>12 / 17</Text>
+    </Box>
+
+</Slide>

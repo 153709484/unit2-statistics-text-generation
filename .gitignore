@@ -1,0 +1,23 @@
+# —— 运行时与可再生成 ——
+**/runtime/
+**/data/sessions/
+**/data/uploads/
+**/__pycache__/
+*.pyc
+.tmp_pdf/
+.build/
+
+# 材料包里的程序副本：由 sync-to-package.py 从 predict-next/ 生成，可重建
+最新版材料包-20261213/课堂程序/
+
+# 系统与临时
+Thumbs.db
+desktop.ini
+~$*
+*.log
+
+# 工具目录（含会话缓存），不进版本库
+.workbuddy/
+
+# 幻灯片工具的中间命令日志
+**/.slidep/

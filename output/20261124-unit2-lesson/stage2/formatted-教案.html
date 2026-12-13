@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="docx-page-size" content="A4">
+<title>我们班的"语言模型"——统计与文本生成（教学设计）</title>
+<style>
+:root {
+  --ff-body: "SimSun", "宋体", serif;
+  --ff-heading: "SimHei", "黑体", sans-serif;
+  --ff-mono: "SimSun", "宋体", monospace;
+  --fs-title: 20pt;
+  --fs-subtitle: 12pt;
+  --fs-h1: 14pt;
+  --fs-h2: 12.5pt;
+  --fs-body: 12pt;
+  --fs-table: 10.5pt;
+  --fs-small: 10.5pt;
+  --lh-body: 1.6;
+  --lh-heading: 1.35;
+  --fw-bold: 700;
+  --fw-normal: 400;
+  --color-primary: #1B4B7A;
+  --color-text: #1A1A1A;
+  --color-muted: #5A6570;
+  --color-border: #B9C4CF;
+  --color-bg: #F2F5F8;
+  --color-head-bg: #E4EBF2;
+  --spacing-paragraph: 0.55em;
+  --spacing-section: 1.5em;
+  --spacing-block: 0.8em;
+  --spacing-cell: 4pt;
+  --page-content-width: 16.4cm;
+  --margin-page: 2.2cm;
+}
+@page {
+  margin: var(--margin-page);
+  @bottom-center { content: counter(page); }
+}
+body {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+  max-width: var(--page-content-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+p.doc-title {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-title);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  margin: 0 0 var(--spacing-block) 0;
+  line-height: var(--lh-heading);
+}
+p.doc-subtitle {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-subtitle);
+  font-weight: var(--fw-normal);
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  margin: 0 0 var(--spacing-section) 0;
+}
+h1 {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-indent: 0;
+  text-align: left;
+  margin: var(--spacing-section) 0 var(--spacing-block) 0;
+  line-height: var(--lh-heading);
+}
+p {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  text-indent: 2em;
+  text-align: justify;
+  margin: 0 0 var(--spacing-paragraph) 0;
+  line-height: var(--lh-body);
+}
+ul, ol {
+  margin: 0 0 var(--spacing-block) 0;
+  padding-left: 1.6em;
+}
+li {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  text-align: left;
+  margin-bottom: var(--spacing-paragraph);
+  line-height: var(--lh-body);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 var(--spacing-block) 0;
+}
+caption {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  text-align: left;
+  margin-bottom: var(--spacing-cell);
+}
+th {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-table);
+  font-weight: var(--fw-bold);
+  color: var(--color-text);
+  background: var(--color-head-bg);
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-cell);
+  text-align: left;
+  line-height: var(--lh-body);
+}
+td {
+  font-family: var(--ff-body);
+  font-size: var(--fs-table);
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-cell);
+  text-align: left;
+  vertical-align: top;
+  line-height: var(--lh-body);
+}
+p.cell {
+  font-size: var(--fs-table);
+  text-indent: 0;
+  text-align: left;
+  margin: 0;
+  line-height: var(--lh-body);
+}
+p.board {
+  font-family: var(--ff-mono);
+  font-size: var(--fs-small);
+  text-indent: 0;
+  text-align: left;
+  margin: 0;
+  line-height: 1.5;
+}
+td.board-cell {
+  background: var(--color-bg);
+  padding: var(--spacing-block);
+}
+</style>
+</head>
+<body>
+<section role="body">
+
+<p class="doc-title">我们班的"语言模型"——统计与文本生成</p>
+<p class="doc-subtitle">八年级 · 信息科技 · 第二单元「文本的智能生成」第 2 课时 · 教学设计</p>
+
+<h1>一、基本信息</h1>
+<table>
+<thead>
+<tr><th style="width:18%">项目</th><th>内容</th></tr>
+</thead>
+<tbody>
+<tr><td><p class="cell">学科</p></td><td><p class="cell">信息科技</p></td></tr>
+<tr><td><p class="cell">年级</p></td><td><p class="cell">八年级</p></td></tr>
+<tr><td><p class="cell">教材</p></td><td><p class="cell">《义务教育信息科技教学指南 人工智能与智慧社会 人工智能专册》第二单元第 6 课《统计与文本生成》</p></td></tr>
+<tr><td><p class="cell">课时</p></td><td><p class="cell">1 课时（45 分钟）</p></td></tr>
+<tr><td><p class="cell">课型</p></td><td><p class="cell">新授 + 实践活动课</p></td></tr>
+<tr><td><p class="cell">教学环境</p></td><td><p class="cell">具备上网条件的信息科技实验室；教师机投屏；学生每人一台电脑或手机（同一局域网，扫码进入课堂投票程序）</p></td></tr>
+</tbody>
+</table>
+
+<h1>二、课标依据与单元定位</h1>
+<p>本课落实《义务教育信息科技课程标准（2022年版2025年修订）》"人工智能与智慧社会"模块：</p>
+<ul>
+<li>内容要求（2）：通过分析典型的人工智能应用场景，了解人工智能的基本特征及所依赖的<strong>数据、算法和算力</strong>三大技术基础。</li>
+<li>内容要求（3）：通过对比不同的人工智能应用场景，初步了解人工智能中的<strong>搜索、推理、预测和机器学习</strong>等不同实现方式。</li>
+</ul>
+<p><strong>大单元视角</strong>：本单元四课构成一条完整的"机器如何读写文本"的链条——第 5 课<strong>切</strong>（词、分词、词表：把句子切成机器能处理的单位）、第 6 课<strong>猜</strong>（统计相邻共现，预测下一个字）、第 7 课<strong>懂</strong>（语义编码，让机器知道"明月"与"玉盘"相近）、第 8 课<strong>看</strong>（注意力机制，捕捉更远距离的关联）。单元大概念为：机器"写"文本，是把语言变成可计算的数据，再依据统计与概率预测下一个单位。</p>
+<p>本课时定位在链条第二环，承接第 5 课的"单位"概念，为第 7 课的"语义"埋伏笔。为在一课时内走完整条"建模—用模—审模"的思维路径，对教材第 6 课作两处取舍：纸笔统计只保留"高频前字"的小表（教材表 6.1 全表 18×18 留作课后补全）；把教材的《古诗生成器》单机软件替换为<strong>全班共同投票生成</strong>的课堂程序，让学生亲手"跑"一遍自己的模型。</p>
+
+<h1>三、学情分析</h1>
+<p>八年级学生已学过数据与编码，能理解"统计次数"的含义，也用过生成式人工智能，容易把"机器会写诗"误认为"机器懂诗"。他们对"概率"的数学表达尚不熟练（本册第 7 课之后的向量知识尚未学习），但对"票数越多越可能"的生活经验充分——这正是本课把"次数"转化为"概率"的脚手架。</p>
+
+<h1>四、教学目标</h1>
+<ol>
+<li>通过统计古诗语料中相邻汉字共同出现的次数并填写共现表，能用自己的话说出"根据前文预测下一个字"的基本原理，并指出表中数值与预测的关系。</li>
+<li>在课堂投票程序中依据共现表为下一个字投票，能对照票型说明"某一字为何更可能"，并把票数换算为归一化概率（如"流"占 40%）。</li>
+<li>通过审读本班模型生成的诗句，能从内容逻辑、语言美感、诗歌特点三个角度各举一条证据，说明"它会接字，但不懂诗"，初步认识统计模型的局限。</li>
+</ol>
+<p><strong>教学重点</strong>：相邻共现统计与"由前文预测后文"的对应关系。</p>
+<p><strong>教学难点</strong>：从"次数"到"概率"的归一化理解；区分"统计上更可能"与"语义上更合理"。</p>
+
+<h1>五、教学准备</h1>
+<ol>
+<li>教师：在教师机启动课堂投票程序，语料选"课本表 6.1 古诗"，投屏页与主持页各开一个窗口；打印学生活动单（每组 1 张 A3 或每人 1 张 A4）。</li>
+<li>学生：4 人一组，每组一份语料卡（10 句五言：山深水流远／风起云自闲／月落空林影／水远风声随／云暗月影深／空山声自远／林暗水流深／风起随云闲／影落深水月／月随流水空）。</li>
+<li>分组分工牌：读句员、报字员、记数员、校对员。</li>
+</ol>
+
+<h1>六、教学过程</h1>
+<table>
+<caption>表 1　教学过程（学生活动为主体，四栏对应）</caption>
+<thead>
+<tr>
+<th style="width:16%">环节（时间）</th>
+<th style="width:36%">学生活动</th>
+<th style="width:26%">教师支持</th>
+<th style="width:22%">评价证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p class="cell">一、接话挑战（5′）</p></td>
+<td><p class="cell">打开投票程序，30 秒内依次作答三题："小猫＿＿""小鱼＿＿""小鸟＿＿"（奔跑／游泳／飞翔）。举手说出判断依据："因为猫会跑。"</p></td>
+<td><p class="cell">依次发起三轮快速投票，投屏显示票型；追问："机器没有见过猫，它凭什么也选'奔跑'？"板书"前文 → 影响 → 后文"。</p></td>
+<td><p class="cell">投票参与率；口头解释是否指向"前文决定后文"</p></td>
+</tr>
+<tr>
+<td><p class="cell">二、给语料"记账"（10′）</p></td>
+<td><p class="cell">4 人小组按分工统计语料中相邻两字出现的次数：读句员读句、报字员报相邻字对、记数员打"正"字、校对员复核。完成活动单表 1（山、深、水、流、风、起 六个前字），并找出"一个是 0 的格子"。</p></td>
+<td><p class="cell">巡视时只提三个问题："'深'后面接过哪些字，各几次？""哪一格是 0，为什么 0 这么多？""如果只记'接过'、不记次数，会丢掉什么？"</p></td>
+<td><p class="cell">活动单表 1 的准确性；能否指出零值格子的含义</p></td>
+</tr>
+<tr>
+<td><p class="cell">三、让全班跑一遍模型（15′）</p></td>
+<td><p class="cell">抽取起始字"山"，全班在投票程序中为"山"后面接什么字投票。第 1 轮凭感觉投，落屏后对照自己的共现表修正；第 2 轮起先看表再投，并说出理由。随落屏逐字连句，记录每轮"班级票数第一"与"自己表中次数第一"是否一致。</p></td>
+<td><p class="cell">每轮落屏后定点追问："票数最多的是'深'，表里也是 2 次吗？""5 个人投'远'、1 个人投'风'，能说'远'的概率是 5/6 吗？"顺势给出归一化算式：2/5 = 40%。</p></td>
+<td><p class="cell">活动单表 2（每轮：我投的字／最高票字／票数／与我的统计是否一致）；能否完成一次归一化换算</p></td>
+</tr>
+<tr>
+<td><p class="cell">四、审判我们的模型（10′）</p></td>
+<td><p class="cell">读本班生成的诗句（另附两条教师预置的"不通"句），小组从三个角度找证据：读起来顺不顺（语言美感）、意思通不通（内容逻辑）、像不像诗（对仗押韵意象），填活动单"诊断卡"。每组派 1 人用一句话发布证据，全班投票评选"最有力的证据"。</p></td>
+<td><p class="cell">抛出递进追问："它知道'明月'是什么吗？""换一份《春晓》的语料，它会变成另一个诗人吗？""既然它不懂诗，为什么有时接得很妙？"收束到：它统计了搭配，没有理解意义。</p></td>
+<td><p class="cell">诊断卡三条证据的角度是否齐全；发布时能否用"因为……所以……"表述</p></td>
+</tr>
+<tr>
+<td><p class="cell">五、写下"机器的懂"（5′）</p></td>
+<td><p class="cell">在活动单底栏写一句话："机器的'懂'，在我看来是＿＿＿＿。"贴到黑板"观点墙"。</p></td>
+<td><p class="cell">抽取 3 条朗读，指向前方："今天我们只用了 10 句诗、18 个字；如果给它整个唐诗库呢？"预告第 7 课：机器怎么知道"明月"和"玉盘"是一回事。</p></td>
+<td><p class="cell">一句话表述的准确性（能体现"统计"而非"理解"）</p></td>
+</tr>
+</tbody>
+</table>
+
+<h1>七、板书设计</h1>
+<table>
+<tbody>
+<tr>
+<td class="board-cell">
+<p class="board">　　　　统计与文本生成</p>
+<p class="board">&nbsp;</p>
+<p class="board">　前文　→　影响　→　后文　　　　　次数　→　概率</p>
+<p class="board">　山 → 深(1) 声(1)　　　　　　　深 → 水(2)</p>
+<p class="board">　水 → 流(2) 远/月/空(1)　　　　流：2/5 = 40%</p>
+<p class="board">&nbsp;</p>
+<p class="board">　　　　会 接 字　≠　懂 诗</p>
+<p class="board">&nbsp;</p>
+<p class="board">　　　　　　　观点墙</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<h1>八、分层作业</h1>
+<table>
+<thead>
+<tr><th style="width:22%">层次</th><th>任务</th></tr>
+</thead>
+<tbody>
+<tr><td><p class="cell">基础（必做）</p></td><td><p class="cell">补全活动单中共现表的其余行，并算出"水"后面各字的概率。</p></td></tr>
+<tr><td><p class="cell">进阶（选做）</p></td><td><p class="cell">另取一首五言（如《春晓》）统计共现，比较同一模型在两种语料下的生成差别，写 3 句话说明差异原因。</p></td></tr>
+<tr><td><p class="cell">挑战（选做）</p></td><td><p class="cell">找出本班模型一次"接得妙"和一次"接得离谱"的例子，各写一句解释：妙在哪里，离谱在哪里。</p></td></tr>
+</tbody>
+</table>
+
+<h1>九、评价量表</h1>
+<table>
+<thead>
+<tr>
+<th style="width:18%">评价维度</th>
+<th style="width:28%">★★★（优秀）</th>
+<th style="width:27%">★★（合格）</th>
+<th style="width:27%">★（待努力）</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><p class="cell">共现统计</p></td><td><p class="cell">表填完整、零值解释到位</p></td><td><p class="cell">表基本正确，个别计数偏差</p></td><td><p class="cell">计数错误较多，需同伴协助</p></td></tr>
+<tr><td><p class="cell">概率与预测</p></td><td><p class="cell">能独立完成归一化并解释票型</p></td><td><p class="cell">能说出"次数多的更可能"</p></td><td><p class="cell">只能凭感觉投票</p></td></tr>
+<tr><td><p class="cell">证据意识</p></td><td><p class="cell">三角度齐全且论证清楚</p></td><td><p class="cell">能举 1～2 条证据</p></td><td><p class="cell">只能说"感觉不通顺"</p></td></tr>
+</tbody>
+</table>
+
+<h1>十、教学反思预设</h1>
+<p>本课最容易滑向"教师演示软件、学生围观"。防守点在环节三：<strong>必须先让学生"错"一次</strong>（凭感觉投票与统计结果不符），再让他们自己发现"看表投票更准"，模型的威力才由学生说出来。若课堂时间紧张，环节二的六行可压缩为三行（山、深、水），但环节四的"审判"不能删——那是本课从"会用"走向"会判断"的关键一步。</p>
+<p>另需注意：投票程序的词云中混有"未出现"的灰色干扰字，这是刻意设计的教学点（有候选≠会发生），第一次出现时要点明，避免学生误以为这些字也"被统计过"。</p>
+
+</section>
+</body>
+</html>

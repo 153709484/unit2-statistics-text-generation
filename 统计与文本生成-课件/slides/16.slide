@@ -1,0 +1,66 @@
+// 15 小结页 · 回到驱动问题 + 三条证据
+// blocks: [标题] [回问句 y150-200] [三列证据 y230-500] [结论条 y560-620]
+// decor: 三列编号 × 主色 / 结论条辅底
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 16 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>六 ｜ 总结提升：回到开头那个问题</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>学案第 12 题</Text>
+    </Box>
+
+    <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        它猜对了，仅此而已
+    </Text>
+
+    <Text style={{ fontSize: 22, color: '#5B7288', lineHeight: 1.6, marginTop: 16 }}>
+        开头问：机器替我们接出来的字，是猜对了，还是懂了？
+    </Text>
+
+    <Box style={{ flexDirection: 'row', gap: 40, marginTop: 40 }}>
+
+        <Box style={{ width: 360 }}>
+            <Text style={{ fontSize: 16, color: '#78626E', letterSpacing: 1 }}>证据一</Text>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.4, marginTop: 10 }}>
+                它接得对，因为数过
+            </Text>
+            <Text style={{ fontSize: 20, color: '#3E4E5D', lineHeight: 1.7, marginTop: 12 }}>
+                语料里「深」跟在「山」后面最常见，所以它挑「深」。依据全在那张表里。
+            </Text>
+        </Box>
+
+        <Box style={{ width: 360 }}>
+            <Text style={{ fontSize: 16, color: '#78626E', letterSpacing: 1 }}>证据二</Text>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.4, marginTop: 10 }}>
+                它手里只有符号和次数
+            </Text>
+            <Text style={{ fontSize: 20, color: '#3E4E5D', lineHeight: 1.7, marginTop: 12 }}>
+                「山」和「深」在它那里是两个符号。它们之间唯一的联系，是挨在一起出现过几次。
+            </Text>
+        </Box>
+
+        <Box style={{ width: 360 }}>
+            <Text style={{ fontSize: 16, color: '#78626E', letterSpacing: 1 }}>证据三</Text>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.4, marginTop: 10 }}>
+                它每轮都从同一张表开始
+            </Text>
+            <Text style={{ fontSize: 20, color: '#3E4E5D', lineHeight: 1.7, marginTop: 12 }}>
+                一整节课，语料原样，表也原样。它接得再多，用的还是同一张表。
+            </Text>
+        </Box>
+
+    </Box>
+
+    <Box style={{ flex: 1 }} />
+
+    <Box style={{ background: '#DDEFF6', padding: '18px 24px', borderRadius: 4 }}>
+        <Text style={{ fontSize: 24, color: '#1B242D', lineHeight: 1.5 }}>
+            会接字，靠的是数出来的规律；这句话说了什么，要问读它的人。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>16 / 17</Text>
+    </Box>
+
+</Slide>

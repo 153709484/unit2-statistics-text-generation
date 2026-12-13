@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>预测下一个字 · 主持端</title>
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/board.css" />
+  <link rel="stylesheet" href="/css/host.css" />
+</head>
+<body>
+  <div class="host-app">
+    <!-- 左：控制台 -->
+    <aside class="side">
+      <div class="brand">预测下一个字<span>课堂投票 · 主持端</span></div>
+
+      <!-- 流程放最上面并吸顶：投影时老师在 1366×768 的屏上也不用滚就能点到 -->
+      <section class="side-block flow-block">
+        <h4>流程</h4>
+        <div class="flow-row">
+          <button class="btn btn-primary" id="btnLock" title="结束收票，不再接受新投票（快捷键 L）">锁定投票</button>
+          <button class="btn btn-accent" id="btnReveal" title="公布票型并落屏（快捷键 空格）">确认落屏</button>
+        </div>
+        <button class="btn" id="btnNext">下一轮 →</button>
+        <button class="btn" id="btnReset">重置本句</button>
+        <div class="flow-hint" id="flowHint">先选起始字，点「开始本轮」。</div>
+      </section>
+
+      <section class="side-block">
+        <h4>语料</h4>
+        <select id="corpusSelect"></select>
+        <div class="stat" id="corpusStat">—</div>
+        <label class="unit-row">切分
+          <select id="cfgUnit">
+            <option value="">跟随语料</option>
+            <option value="char">按字</option>
+            <option value="word">按词</option>
+          </select>
+        </label>
+        <button class="btn btn-sm" id="btnUpload">上传 / 粘贴语料</button>
+      </section>
+
+      <section class="side-block">
+        <h4 id="startLabel">起始字</h4>
+        <div class="start-row">
+          <input type="text" id="startChar" maxlength="8" value="山" />
+          <button class="btn btn-primary" id="btnStart">开始本轮</button>
+        </div>
+        <div class="suggests" id="startSuggests"></div>
+        <div class="start-more" id="startMore">
+          <select id="startAll" title="语料里后继最多的项，按顺序排"><option value="__none">更多…</option></select>
+          <button class="btn btn-sm" id="btnRandomStart" title="从候选里随便挑一个">随机</button>
+        </div>
+      </section>
+
+      <section class="side-block">
+        <h4>设置</h4>
+        <div class="set-grid">
+          <label>自动截止 <input type="number" id="cfgAutoLock" min="0" max="600" step="5" /> 秒
+            <span class="muted" style="font-size:11px">(0=手动)</span></label>
+          <label>句子上限 <input type="number" id="cfgMaxLen" min="3" max="30" /> <span id="maxLenUnit">字</span></label>
+          <label>词云字数 <input type="number" id="cfgMaxChars" min="6" max="100" /> 个
+            <span class="muted" style="font-size:11px">(含补位)</span></label>
+          <label><input type="checkbox" id="cfgStrict" /> 只用直接后继（严格对齐课本）</label>
+          <label><input type="checkbox" id="cfgPad" /> 候选不足时补"未出现"字</label>
+          <label><input type="checkbox" id="cfgChange" /> 允许改票</label>
+          <label><input type="checkbox" id="cfgShowSentence" /> 学生端显示整句
+            <span class="muted" style="font-size:11px">(关＝只看前一个字)</span></label>
+        </div>
+      </section>
+
+      <div class="side-foot">
+        <a class="link" id="btnExport">导出本轮记录（CSV，Excel 可直接开）</a>
+        <a class="link" id="btnExportJson">导出完整数据（JSON）</a>
+        <a class="link" id="btnScreen">打开纯投屏页（双屏用）</a>
+        <a class="link" href="/solo" target="_blank" rel="noopener">单机练习页（学生自己造一句）</a>
+      </div>
+    </aside>
+
+    <!-- 中：大屏 -->
+    <main class="main">
+      <div class="main-bar">
+        <div class="left" id="barLeft">未连接</div>
+        <div class="right">
+          <button class="btn btn-sm" id="btnProj">投屏模式 (P)</button>
+          <button class="btn btn-sm" id="btnFull">全屏 (F)</button>
+        </div>
+      </div>
+      <div class="board-wrap">
+        <section class="board" id="board">
+          <div class="board-head">
+            <div class="board-round">等待开始</div>
+            <div class="board-stats"></div>
+          </div>
+          <div class="board-sentence"></div>
+          <div class="board-stage"></div>
+          <div class="board-foot"></div>
+        </section>
+      </div>
+    </main>
+
+    <!-- 右：二维码与名单 -->
+    <aside class="roster">
+      <div class="roster-head"><span>学生</span><span id="rosterCount">0 / 0</span></div>
+      <div class="net-card">
+        <div class="net-url" id="netUrl">获取地址中…</div>
+        <img id="qrImg" alt="学生扫码进入" />
+        <div class="net-actions">
+          <button class="btn btn-sm" id="btnSelftest">网络自检</button>
+          <button class="btn btn-sm" id="btnFw">一键放行</button>
+        </div>
+        <div class="net-msg" id="netMsg">学生机浏览器打开上面的网址即可</div>
+      </div>
+      <div class="roster-list" id="rosterList">
+        <div class="empty-tip">还没有学生进入<br />让他们扫码，或手动输入网址</div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 投屏模式下的浮条：控件都隐藏了，至少得能锁定和落屏 -->
+  <div class="proj-bar" id="projBar">
+    <button class="btn btn-sm" id="pbLock">锁定投票</button>
+    <button class="btn btn-sm btn-primary" id="pbReveal">确认落屏</button>
+    <button class="btn btn-sm" id="pbNext">下一轮 →</button>
+    <span class="sep"></span>
+    <button class="btn btn-sm" id="pbExit">退出投屏 (P)</button>
+  </div>
+
+  <!-- 上传语料弹窗 -->
+  <div class="modal-mask hidden" id="upMask">
+    <div class="modal">
+      <h3>上传 / 粘贴语料</h3>
+      <div class="up-grid">
+        <div class="up-row">
+          <input type="text" id="upName" placeholder="语料名称，如：唐诗三百首" />
+          <label class="btn btn-sm" style="position:relative;overflow:hidden">
+            选择 txt 文件
+            <input type="file" id="upFile" accept=".txt,text/plain" style="position:absolute;inset:0;opacity:0;cursor:pointer" />
+          </label>
+        </div>
+        <textarea id="upText" placeholder="也可以直接粘贴中文文本，超过 20 个汉字即可。标点、数字、英文会自动忽略。"></textarea>
+        <div class="up-tip">
+          统计方式：按句（。！？；换行）切分，只保留汉字，统计<strong>相邻两个字</strong>共现次数——与课本第 6 课表 6.1 完全一致。
+          文本越长，候选越丰富，词云越饱满。
+        </div>
+        <div class="up-actions">
+          <button class="btn" id="upCancel">取消</button>
+          <button class="btn btn-primary" id="upOk">导入并切换</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/sse.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/board.js"></script>
+  <script src="/js/host.js"></script>
+</body>
+</html>

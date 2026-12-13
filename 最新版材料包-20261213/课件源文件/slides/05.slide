@@ -1,0 +1,83 @@
+// 05 概念页 · 左文右图（举手统计）
+// blocks: [标题全区] [左文 60-680] [右图 760-1220]
+// decor: 辅底条 × 图底 / 细线 × 左侧
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 20 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>一 ｜ 情境导入</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>全班举手人数 · 示意</Text>
+    </Box>
+
+    <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        没用电脑，我们也做成了一件事
+    </Text>
+
+    <Box style={{ flexDirection: 'row', flex: 1, gap: 80, marginTop: 36 }}>
+
+        <Box style={{ width: 620, flexDirection: 'column', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 24, color: '#3E4E5D', lineHeight: 1.8 }}>
+                把大家想到的字收上来，一笔记一个人，
+                <br />
+                数一数哪个最多——把全班举手的人数记下来。
+            </Text>
+            <Text style={{ fontSize: 24, color: '#3E4E5D', lineHeight: 1.8, marginTop: 20 }}>
+                这件事，你刚才已经亲手做过一遍了。
+                <br />
+                这一遍先不起名字，等会儿我们对一对课本怎么叫它。
+            </Text>
+            <Box style={{ background: '#DDEFF6', padding: '18px 24px', marginTop: 36, borderRadius: 4 }}>
+                <Text style={{ fontSize: 22, color: '#1B242D', lineHeight: 1.6 }}>
+                    刚才你也做了一次统计，只是没把它写下来。
+                </Text>
+            </Box>
+        </Box>
+
+        <Box style={{ width: 460, flexDirection: 'column', justifyContent: 'center', gap: 18 }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ width: 40, fontSize: 28, color: '#78626E', fontFamily: '"华文楷体", "KaiTi", serif' }}>深</Text>
+                <Box style={{ width: 300, height: 30, background: '#DDEFF6' }}>
+                    <Box style={{ width: 300, height: 30, background: '#78626E' }} />
+                </Box>
+                <Text style={{ width: 56, fontSize: 20, color: '#3E4E5D' }}>9 人</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ width: 40, fontSize: 28, color: '#3E4E5D', fontFamily: '"华文楷体", "KaiTi", serif' }}>声</Text>
+                <Box style={{ width: 300, height: 30, background: '#DDEFF6' }}>
+                    <Box style={{ width: 200, height: 30, background: '#3E4E5D' }} />
+                </Box>
+                <Text style={{ width: 56, fontSize: 20, color: '#3E4E5D' }}>6 人</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ width: 40, fontSize: 28, color: '#3E4E5D', fontFamily: '"华文楷体", "KaiTi", serif' }}>水</Text>
+                <Box style={{ width: 300, height: 30, background: '#DDEFF6' }}>
+                    <Box style={{ width: 133, height: 30, background: '#3E4E5D' }} />
+                </Box>
+                <Text style={{ width: 56, fontSize: 20, color: '#3E4E5D' }}>4 人</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ width: 40, fontSize: 28, color: '#3E4E5D', fontFamily: '"华文楷体", "KaiTi", serif' }}>远</Text>
+                <Box style={{ width: 300, height: 30, background: '#DDEFF6' }}>
+                    <Box style={{ width: 100, height: 30, background: '#5B7288' }} />
+                </Box>
+                <Text style={{ width: 56, fontSize: 20, color: '#3E4E5D' }}>3 人</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ width: 40, fontSize: 28, color: '#3E4E5D', fontFamily: '"华文楷体", "KaiTi", serif' }}>风</Text>
+                <Box style={{ width: 300, height: 30, background: '#DDEFF6' }}>
+                    <Box style={{ width: 67, height: 30, background: '#5B7288' }} />
+                </Box>
+                <Text style={{ width: 56, fontSize: 20, color: '#3E4E5D' }}>2 人</Text>
+            </Box>
+            <Text style={{ fontSize: 16, color: '#5B7288', marginTop: 8 }}>
+                人数为示意，用于说明"数一数、比一比"这件事
+            </Text>
+        </Box>
+
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>05 / 17</Text>
+    </Box>
+
+</Slide>

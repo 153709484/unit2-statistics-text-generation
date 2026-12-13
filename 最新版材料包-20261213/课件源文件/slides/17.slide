@@ -1,0 +1,63 @@
+// 16 作业与迁移页 · 细线表格 + 预告
+// blocks: [标题] [作业表 y150-430] [预告 y470-620]
+// decor: 辅底条 × 预告 / 母题：18 个字 → 整个唐诗库
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 18 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>课后 ｜ 三层作业</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>学案上还没写完的部分</Text>
+    </Box>
+
+    <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        下一课：机器怎么知道「明月」和「玉盘」是一回事
+    </Text>
+
+    <Table
+        style={{ width: '100%', height: 250, marginTop: 28 }}
+        defaultTextStyle={{ fontSize: 20, textAlign: 'left', color: '#1B242D' }}
+        defaultCellStyle={{
+            border: {
+                left: { width: 0, color: '#F4F9FB' },
+                right: { width: 0, color: '#F4F9FB' },
+                top: { width: 0, color: '#F4F9FB' },
+                bottom: { width: 1, color: '#D2DFE4' },
+            },
+        }}
+        cells={[
+            [
+                { text: '层次', textStyle: { bold: true, color: '#5B7288', fontSize: 18 } },
+                { text: '任务', textStyle: { bold: true, color: '#5B7288', fontSize: 18 } },
+            ],
+            [
+                { text: '基础（必做）', textStyle: { bold: true, color: '#3E4E5D' } },
+                '把第 4 题抄下的那个名字，用自己的话解释一遍，不超过三句，不许照抄课本原句',
+            ],
+            [
+                { text: '进阶（选做）', textStyle: { bold: true, color: '#3E4E5D' } },
+                '换起始字「月」：先写下你猜它接什么、凭什么，回家用程序验一次，记下差在哪',
+            ],
+            [
+                { text: '挑战（选做）', textStyle: { bold: true, color: '#3E4E5D' } },
+                '回想课上哪一次接得妙、哪一次接不上，各写一句：妙在哪里，断在哪里',
+            ],
+        ]}
+    />
+
+    <Box style={{ flex: 1 }} />
+
+    <Box style={{ background: '#DDEFF6', padding: '22px 24px', borderRadius: 4 }}>
+        <Text style={{ fontSize: 22, color: '#1B242D', lineHeight: 1.6 }}>
+            今天我们只用了 <span style={{ fontWeight: 'bold' }}>10 句诗、18 个字</span>。如果换成整个唐诗库，
+            它会不会就"懂"了？
+        </Text>
+        <Text style={{ fontSize: 20, color: '#5B7288', lineHeight: 1.6, marginTop: 10 }}>
+            第 7 课「懂」：语义编码——让机器知道「明月」与「玉盘」其实靠得很近。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>17 / 17</Text>
+    </Box>
+
+</Slide>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="docx-page-size" content="A4">
+<title>学案：跟全班一起，把一句话接下去</title>
+<style>
+:root {
+  --ff-body: "SimSun", "宋体", serif;
+  --ff-heading: "SimHei", "黑体", sans-serif;
+  --fs-title: 16pt;
+  --fs-core: 12pt;
+  --fs-h1: 12.5pt;
+  --fs-body: 11.5pt;
+  --fs-table: 9.5pt;
+  --fs-grid: 8.5pt;
+  --fs-small: 9.5pt;
+  --lh-body: 1.5;
+  --fw-bold: 700;
+  --fw-normal: 400;
+  --color-primary: #1B4B7A;
+  --color-text: #1A1A1A;
+  --color-muted: #5A6570;
+  --color-border: #9AA7B4;
+  --color-line: #B7C2CE;
+  --color-head-bg: #E8EEF4;
+  --color-core-bg: #F5F1E8;
+  --spacing-paragraph: 0.25em;
+  --spacing-section: 1.1em;
+  --spacing-cell: 3pt;
+  --cell-height: 0.68cm;
+  --grid-cell-height: 0.58cm;
+  --line-gap: 0.5cm;
+  --page-content-width: 17cm;
+  --margin-page: 1.8cm;
+}
+@page {
+  margin: var(--margin-page);
+  @bottom-right { content: counter(page) " / " counter(pages); }
+}
+body {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+  max-width: var(--page-content-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+p.doc-title {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-title);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+p.id-line {
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+p.lead {
+  font-size: var(--fs-small);
+  text-indent: 2em;
+  text-align: justify;
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+h1 {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-indent: 0;
+  text-align: left;
+  margin: var(--spacing-section) 0 var(--spacing-paragraph) 0;
+}
+p.tag {
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  text-indent: 0;
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+p {
+  font-size: var(--fs-body);
+  text-indent: 0;
+  text-align: left;
+  margin: 0 0 var(--spacing-paragraph) 0;
+  line-height: var(--lh-body);
+}
+p.q {
+  margin: var(--spacing-paragraph) 0 var(--spacing-paragraph) 0;
+  text-align: justify;
+}
+p.line {
+  border-bottom: 1px solid var(--color-line);
+  margin: 0 0 var(--line-gap) 0;
+  padding-bottom: 0.02cm;
+  height: 0.75cm;
+  text-indent: 0;
+}
+p.hint {
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  text-indent: 0;
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+th {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-table);
+  font-weight: var(--fw-bold);
+  background: var(--color-head-bg);
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-cell);
+  text-align: center;
+  line-height: var(--lh-body);
+}
+td {
+  font-size: var(--fs-table);
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-cell);
+  text-align: left;
+  vertical-align: middle;
+  height: var(--cell-height);
+  line-height: var(--lh-body);
+}
+td.c { text-align: center; }
+table.grid th { font-size: var(--fs-grid); }
+table.grid td {
+  font-size: var(--fs-grid);
+  height: var(--grid-cell-height);
+  text-align: center;
+}
+table.core {
+  background: var(--color-core-bg);
+  border: 1px solid var(--color-border);
+  margin: 0 0 var(--spacing-paragraph) 0;
+}
+table.core td {
+  border: none;
+  padding: 6pt 10pt;
+  text-align: center;
+  height: auto;
+}
+p.core-label {
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  margin: 0 0 2pt 0;
+}
+p.core-text {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-core);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<section role="body">
+
+<p class="doc-title">跟全班一起，把一句话接下去</p>
+<p class="id-line">八年级信息科技 · 第二单元第 6 课《统计与文本生成》　班级＿＿＿　姓名＿＿＿　组号＿＿</p>
+
+<p class="lead">这节课你会一轮一轮投票，每一轮只投一个字。全班投得最多的那个字，会被接到句子上——你每投一票，这句话就长一个字。学案上你主要记两轮：凭感觉的那一次，和后来带着依据的那一次。</p>
+
+<table class="core">
+<tbody>
+<tr>
+<td>
+<p class="core-label">这节课要回答的问题</p>
+<p class="core-text">机器替我们接出来的字，是猜对了，还是懂了？</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<h1>一　先不用手机</h1>
+<p class="tag">老师在黑板上写下一个字，全班一起接。</p>
+
+<p class="q"><strong>1.</strong> 黑板上的字是「＿＿」。你第一反应想接哪个字？＿＿＿</p>
+<p class="q"><strong>2.</strong> 全班举手，想到最多的那个字是「＿＿」，有＿＿个人。老师画正字，一笔一个人。</p>
+<p class="q"><strong>3.</strong> 刚才我们没用电脑，可也做成了一件事。如果让你给这件事起个名字，你会叫它：</p>
+<p class="line">&nbsp;</p>
+<p class="hint">先自己写，等会儿我们再看看课本上它叫什么。</p>
+
+<h1>二　第一轮：凭感觉投</h1>
+<p class="tag">屏幕上的起始字是「山」。先别管别的，投你觉得最顺的那个。</p>
+
+<p class="q"><strong>4.</strong> 词云里，字最大的是哪个？「＿＿」。你觉得它为什么这么大？</p>
+<p class="line">&nbsp;</p>
+
+<p class="q"><strong>5.</strong> 我投的字是「＿＿」。</p>
+<p class="q"><strong>6.</strong> 我凭什么投它（只准选一个）：</p>
+<p>□ 就是觉得顺　□ 我读过这样用　□ 它看着最大　□ 说不清，手就先点下去了</p>
+
+<p class="q"><strong>7.</strong> 投完我改过吗：□ 没改　□ 改过，从「＿＿」改成「＿＿」</p>
+<p>改的那一下，我在犹豫：</p>
+<p class="line">&nbsp;</p>
+
+<p class="q"><strong>8.</strong> 落屏的字是「＿＿」。我 □ 中了　□ 差一点</p>
+
+<p class="q"><strong>9.</strong> 回头想想，我这一投其实是在做哪件事？（可以多选）</p>
+<p>□ 数了数这个字后面跟过哪些字</p>
+<p>□ 挑了一个我觉得顺的</p>
+<p>□ 挑了词云里最大的那个</p>
+<p>□ 随便点的，没想</p>
+
+<h1>三　看一眼大屏：两条线对上了吗</h1>
+<p class="tag">投屏上并排有两个图。左边圆饼是全班谁得了多少票，右边长条是票数对着词云里的概率。</p>
+
+<p class="q"><strong>10.</strong> 票数最高的字是「＿＿」，机器概率最高的字是「＿＿」。它们 □ 是同一个　□ 不是</p>
+<p class="q"><strong>11.</strong> 右边那个长条图里，全班的票和机器的概率，是齐头并进，还是有的地方对不上？</p>
+<p class="line">&nbsp;</p>
+
+<h1>四　第二轮：这次先看再投</h1>
+<p class="tag">句子已经长了一点。这次投之前，先看一眼词云里哪个字最大。</p>
+
+<p class="q"><strong>12.</strong> 词云里最大的字是「＿＿」。</p>
+<p class="q"><strong>13.</strong> 我投的字是「＿＿」。它是最大的那个吗？□ 是　□ 不是</p>
+<p class="q"><strong>14.</strong> 落屏是「＿＿」。我 □ 中了　□ 差一点</p>
+
+<p class="q"><strong>15.</strong> 我好像发现了一件事：投词云里最大的那个字，中的机会更大。□ 对　□ 不对</p>
+<p class="q"><strong>16.</strong> 如果第 15 题选了「对」，请停一下，回答这一句：我刚才那一投，是在<strong>猜</strong>，还是在<strong>算</strong>？</p>
+<p class="line">&nbsp;</p>
+<p class="hint">这一问没有标准答案，但你的答案很重要，下一节要用。</p>
+
+<h1>五　回头看看：把你的动作对上一个名字</h1>
+<p class="tag">下面每一条，都是一个概念在课堂上的样子。慢慢读，一条一条往下看。</p>
+
+<p class="q"><strong>相邻字词共现次数</strong>——数一数前一个字后面跟过哪些字，各跟过几次。</p>
+<p>你数了吗？　□ 数了　　□ 没数，凭感觉　　□ 想数，没数清</p>
+
+<p class="q"><strong>由前文预测后文</strong>——只看着前面已经有的字，猜下一个字。</p>
+<p>你投的时候，看的是前面的字吗？　□ 看的　　□ 没看，直接挑的　　□ 说不清</p>
+
+<p class="q"><strong>自回归模型</strong>——投一个字，看一眼前面已经长出来的句子，再选下一个字。</p>
+<p>你是不是投一个字，就把前面的句子重看一遍？　□ 每一轮都重看　　□ 前面几轮看，后面不看了　　□ 没看，光看词云</p>
+
+<p class="q"><strong>共现表多数为 0</strong>——有些字后面是空的，一次都没跟过，投了也白投。</p>
+<p>你有没有投到过「从来没跟过」的字？　□ 投到过　　□ 没投到过　　□ 不知道有没有</p>
+
+<p class="q"><strong>词频</strong>——哪个字平时出现得多，它在词云里就被撑得越大。</p>
+<p>字号越大，你是不是越想投它？　□ 是，越大越想投　　□ 不是，我看别的　　□ 说不清</p>
+
+<p class="q"><strong>分词</strong>——这里是一个字一个字地投，不是把整词拆开来投。</p>
+<p>你投的时候，脑子里跳出来的是一个字，还是一个词？　□ 一个字　　□ 一个词　　□ 没想过</p>
+
+<p class="q"><strong>归一化</strong>——把数出来的那些次数，自己拿笔换算成百分比。</p>
+<p>屏幕上那些百分比，是你自己算的，还是它直接给你的？　□ 我自己算的　　□ 它给我的　　□ 我没注意有百分比</p>
+
+<p class="q"><strong>注意力机制</strong>——看前文的时候，不只盯最后一个字，而是把前面所有字都称一称，各自分一份轻重。</p>
+<p>刚才那句正在长出来的话，你是只看了最后一个字，还是整句都扫了一遍？　□ 只看了最后一个字　　□ 整句都扫了　　□ 说不清</p>
+
+<p class="q"><strong>神经网络</strong>——它靠大量参数现场算，不是翻一次表格就完事。</p>
+<p>你投的时候，是在回忆，还是在计算？　□ 回忆　　□ 计算　　□ 说不清</p>
+
+<p class="q"><strong>反向传播</strong>——错了以后，判断的标准被自动调了，不是自己主动改的。</p>
+<p>投错一次，你下一轮改了吗？　□ 改了，我知道错在哪　　□ 改了，但说不清为什么　　□ 没改</p>
+
+<p class="q"><strong>17.</strong> 这十条里，哪一条<strong>最像</strong>你刚才做的事？把它的名字抄下来：</p>
+<p class="line">&nbsp;</p>
+<p class="q"><strong>18.</strong> 哪一条<strong>最不像</strong>？为什么？</p>
+<p class="line">&nbsp;</p>
+<p class="line">&nbsp;</p>
+
+<p class="hint">回头看第 16 题。你写的是「猜」还是「算」？第 17 题你抄下来的那个名字，就是你那个答案的名字。</p>
+
+<h1>六　最后一句</h1>
+
+<p><strong>刚才那个一直在接字的机器，其实就是你们。</strong>你脑子里那份「哪个字更可能」的感觉，就是一份概率；把全班的票加起来，票数最多的那个字被写进句子——全班合起来，就是一个一个字往外吐的生成器。它不在屏幕里，它坐在这个教室里。</p>
+
+<p>所以真正要问的不是「那台机器懂不懂」，而是：<strong>你们合起来造出来的这个东西，懂不懂？</strong></p>
+
+<p>还有一件事：它没有在学习。语料从第一轮到最后一轮，一个字都没变，它每接一次，都不会比上一次更聪明一点。</p>
+
+<p class="q"><strong>19.</strong> 那它到底是 □ 猜对了　□ 懂了？我这样判断，因为：</p>
+<p class="line">&nbsp;</p>
+<p class="line">&nbsp;</p>
+
+</section>
+</body>
+</html>

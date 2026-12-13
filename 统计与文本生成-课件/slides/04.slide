@@ -1,0 +1,46 @@
+// 03 导入 · 左图右文（田字格大字 + 指令）
+// blocks: [田字格 60-480] [文字 540-1180] ; decor: 田字格细线 × 左块内 / 辅底块 × 左侧贴安全区边 / 细线圈 × 右下
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 24 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>一 ｜ 情境导入</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>学案第 1 ～ 3 题</Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', flex: 1, gap: 60 }}>
+
+        <Box style={{
+            width: 420, height: 440, background: '#DDEFF6', position: 'relative',
+            alignItems: 'center', justifyContent: 'center', borderRadius: 4,
+        }}>
+            <Box style={{ position: 'absolute', left: 0, top: 220, width: 420, height: 1, background: '#C6D8E2' }} />
+            <Box style={{ position: 'absolute', left: 210, top: 0, width: 1, height: 440, background: '#C6D8E2' }} />
+            <Text style={{ fontSize: 200, color: '#3E4E5D', lineHeight: 1.1, fontFamily: '"华文楷体", "KaiTi", serif' }}>山</Text>
+        </Box>
+
+        <Box style={{ width: 680, flexDirection: 'column', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+                黑板上只有一个字：山
+            </Text>
+            <Text style={{ fontSize: 24, color: '#3E4E5D', lineHeight: 1.75, marginTop: 28 }}>
+                给你们二十秒，不用举手。
+                <br />
+                如果接着往下说，你最想在它后面接哪个字？
+            </Text>
+            <Text style={{ fontSize: 24, color: '#5B7288', lineHeight: 1.75, marginTop: 16 }}>
+                想好了，先把第一反应写进学案第 1 题。
+            </Text>
+            <Box style={{ width: 680, height: 1, background: '#D2DFE4', marginTop: 32, marginBottom: 24 }} />
+            <Text style={{ fontSize: 20, color: '#78626E', lineHeight: 1.7 }}>
+                你想到的那个字，是你"见它这么用过很多次"的那一个。
+            </Text>
+        </Box>
+
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>04 / 17</Text>
+    </Box>
+
+</Slide>

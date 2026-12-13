@@ -1,0 +1,70 @@
+// 06 任务页 · 上结论条 + 下双栏（三条规矩 / 学案记三笔）
+// blocks: [结论条 y110-170] [左列规矩 60-700] [右列学案 760-1180]
+// decor: 辅底结论条 × 顶部 / 编号 × 左列（内容）
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 20 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>二 ｜ 自主尝试：凭感觉投</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>8 分钟</Text>
+    </Box>
+
+    <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        这一轮，先别找理由
+    </Text>
+
+    <Box style={{ background: '#DDEFF6', padding: '18px 24px', marginTop: 24, borderRadius: 4 }}>
+        <Text style={{ fontSize: 22, color: '#1B242D', lineHeight: 1.5 }}>
+            起始字是「山」。只管投你觉得最顺的那一个——这一轮，对错不重要。
+        </Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', flex: 1, gap: 60, marginTop: 40 }}>
+
+        <Box style={{ width: 620, flexDirection: 'column', gap: 28, justifyContent: 'center' }}>
+            <Box style={{ flexDirection: 'row', gap: 20 }}>
+                <Text style={{ fontSize: 24, color: '#78626E', fontWeight: 'bold', width: 28 }}>1</Text>
+                <Box style={{ width: 572 }}>
+                    <Text style={{ fontSize: 24, color: '#1B242D', lineHeight: 1.5 }}>投之前可以悬停，看它后面跟过几次</Text>
+                    <Text style={{ fontSize: 20, color: '#5B7288', lineHeight: 1.5, marginTop: 6 }}>看不看由你，但屏幕上已经有这个数了</Text>
+                </Box>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: 20 }}>
+                <Text style={{ fontSize: 24, color: '#78626E', fontWeight: 'bold', width: 28 }}>2</Text>
+                <Box style={{ width: 572 }}>
+                    <Text style={{ fontSize: 24, color: '#1B242D', lineHeight: 1.5 }}>投完还有十秒，想改就改</Text>
+                    <Text style={{ fontSize: 20, color: '#5B7288', lineHeight: 1.5, marginTop: 6 }}>改的那一下，往往就是你心里在犹豫的地方</Text>
+                </Box>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: 20 }}>
+                <Text style={{ fontSize: 24, color: '#78626E', fontWeight: 'bold', width: 28 }}>3</Text>
+                <Box style={{ width: 572 }}>
+                    <Text style={{ fontSize: 24, color: '#1B242D', lineHeight: 1.5 }}>落屏后，只看自己中没中</Text>
+                    <Text style={{ fontSize: 20, color: '#5B7288', lineHeight: 1.5, marginTop: 6 }}>中了屏幕上会放烟花；差一点，先记住那句话：凭什么不是我想的</Text>
+                </Box>
+            </Box>
+        </Box>
+
+        <Box style={{ width: 480, flexDirection: 'column', justifyContent: 'center' }}>
+            <Box style={{ border: '1px solid #D2DFE4', padding: '26px 26px', borderRadius: 4 }}>
+                <Text style={{ fontSize: 20, color: '#5B7288', letterSpacing: 1 }}>学案上，这一轮记三行</Text>
+                <Text style={{ fontSize: 22, color: '#1B242D', lineHeight: 2.2, marginTop: 12 }}>
+                    第 1 题　我投的词是＿＿
+                    <br />
+                    　　　　　为什么投它，勾一个
+                    <br />
+                    第 2 题　落屏是＿＿，我中了吗
+                </Text>
+            </Box>
+            <Text style={{ fontSize: 16, color: '#5B7288', marginTop: 16 }}>
+                这一轮只留证据：投了什么、为什么
+            </Text>
+        </Box>
+
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>07 / 17</Text>
+    </Box>
+
+</Slide>

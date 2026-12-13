@@ -1,0 +1,62 @@
+// 03 情境导入 · 三个现象（三栏卡片）
+// blocks: [页眉] [主标题] [三栏现象卡] [结论条]
+// decor: 辅底卡 × 3（语义：三个现象并列）/ 强调色编号 × 3
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 20 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>一 ｜ 情境导入</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>先说两件大家都见过的怪事（按词元计费那件，留到第六环节）</Text>
+    </Box>
+
+    <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        你见过的 AI，有两个怪毛病
+    </Text>
+
+    <Box style={{ flexDirection: 'row', gap: 32, marginTop: 40, flex: 1 }}>
+
+        <Box style={{ width: 520, background: '#DDEFF6', padding: '26px 28px', borderRadius: 4, flexDirection: 'column' }}>
+            <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#78626E', alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ fontSize: 20, color: '#F4F9FB', fontWeight: 'bold' }}>1</Text>
+            </Box>
+            <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.4, marginTop: 20 }}>
+                一个字一个字往外吐
+            </Text>
+            <Text style={{ fontSize: 20, color: '#3E4E5D', lineHeight: 1.65, marginTop: 14 }}>
+                它是一个字一个字往外冒的。
+            </Text>
+            <Box style={{ flex: 1 }} />
+            <Text style={{ fontSize: 18, color: '#5B7288', lineHeight: 1.6, marginTop: 16 }}>
+                它每吐一个字，都要先回头看一眼前面写出来的字。
+            </Text>
+        </Box>
+
+        <Box style={{ width: 520, background: '#DDEFF6', padding: '26px 28px', borderRadius: 4, flexDirection: 'column' }}>
+            <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#78626E', alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ fontSize: 20, color: '#F4F9FB', fontWeight: 'bold' }}>2</Text>
+            </Box>
+            <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.4, marginTop: 20 }}>
+                网络一不稳就停
+            </Text>
+            <Text style={{ fontSize: 20, color: '#3E4E5D', lineHeight: 1.65, marginTop: 14 }}>
+                它就停在那儿转圈圈，要等一等才继续。
+            </Text>
+            <Box style={{ flex: 1 }} />
+            <Text style={{ fontSize: 18, color: '#5B7288', lineHeight: 1.6, marginTop: 16 }}>
+                每往下写一个字，都要等服务端把下一个字算出来。
+            </Text>
+        </Box>
+
+    </Box>
+
+    <Box style={{ background: '#3E4E5D', padding: '18px 24px', marginTop: 28, borderRadius: 4 }}>
+        <Text style={{ fontSize: 24, color: '#F4F9FB', lineHeight: 1.5 }}>
+            两件看起来不相干的事，为什么会凑到一块儿？
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>03 / 17</Text>
+    </Box>
+
+</Slide>

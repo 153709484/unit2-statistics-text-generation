@@ -1,0 +1,83 @@
+// 02 三次岔口：分支流程（教师用）
+// blocks: [页眉] [三张岔口卡] [汇流条]
+// decor: 强调色编号 × 三卡（语义：分叉点）/ 辅底 × 汇流条
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 14 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>八年级信息科技 · 第 6 课《统计与文本生成》｜三次岔口</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>流程不是一条直线</Text>
+    </Box>
+
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        三次岔口，决定了后面怎么走
+    </Text>
+
+    <Box style={{ flexDirection: 'row', gap: 32, marginTop: 34, flex: 1 }}>
+
+        <Box style={{ width: 365, background: '#DDEFF6', padding: '24px 26px', borderRadius: 4, flexDirection: 'column' }}>
+            <Text style={{ fontSize: 17, color: '#78626E', letterSpacing: 1 }}>岔口一 · 自主尝试</Text>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.45, marginTop: 12 }}>
+                投出来的字和表里对不上
+            </Text>
+            <Box style={{ height: 1, background: '#9FB6C6', marginTop: 18, marginBottom: 16 }} />
+            <Text style={{ fontSize: 17, color: '#5B7288' }}>老师怎么处理</Text>
+            <Text style={{ fontSize: 19, color: '#1B242D', lineHeight: 1.6, marginTop: 8 }}>
+                不发表、不解释，只留一句"先凭感觉走一遭"。
+            </Text>
+            <Box style={{ flex: 1 }} />
+            <Text style={{ fontSize: 17, color: '#5B7288' }}>学生因此看见</Text>
+            <Text style={{ fontSize: 19, color: '#1B242D', lineHeight: 1.6, marginTop: 8 }}>
+                自己先错一次，后面的"两条线"才肯信。
+            </Text>
+        </Box>
+
+        <Box style={{ width: 365, background: '#DDEFF6', padding: '24px 26px', borderRadius: 4, flexDirection: 'column' }}>
+            <Text style={{ fontSize: 17, color: '#78626E', letterSpacing: 1 }}>岔口二 · 迁移应用</Text>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.45, marginTop: 12 }}>
+                候选只有一个了
+            </Text>
+            <Box style={{ height: 1, background: '#9FB6C6', marginTop: 18, marginBottom: 16 }} />
+            <Text style={{ fontSize: 17, color: '#5B7288' }}>老师怎么处理</Text>
+            <Text style={{ fontSize: 19, color: '#1B242D', lineHeight: 1.6, marginTop: 8 }}>
+                不硬造选项，直接说"没得选，它没有别的路"。
+            </Text>
+            <Box style={{ flex: 1 }} />
+            <Text style={{ fontSize: 17, color: '#5B7288' }}>学生因此看见</Text>
+            <Text style={{ fontSize: 19, color: '#1B242D', lineHeight: 1.6, marginTop: 8 }}>
+                表里没写过的字，投上去也没用。
+            </Text>
+        </Box>
+
+        <Box style={{ width: 365, background: '#DDEFF6', padding: '24px 26px', borderRadius: 4, flexDirection: 'column' }}>
+            <Text style={{ fontSize: 17, color: '#78626E', letterSpacing: 1 }}>岔口三 · 第三次迁移</Text>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.45, marginTop: 12 }}>
+                三个候选一样大
+            </Text>
+            <Box style={{ height: 1, background: '#9FB6C6', marginTop: 18, marginBottom: 16 }} />
+            <Text style={{ fontSize: 17, color: '#5B7288' }}>老师怎么处理</Text>
+            <Text style={{ fontSize: 19, color: '#1B242D', lineHeight: 1.6, marginTop: 8 }}>
+                不给建议，只说"没有最大的，你们自己决定"。
+            </Text>
+            <Box style={{ flex: 1 }} />
+            <Text style={{ fontSize: 17, color: '#5B7288' }}>学生因此看见</Text>
+            <Text style={{ fontSize: 19, color: '#1B242D', lineHeight: 1.6, marginTop: 8 }}>
+                投次数最多的准赢——这句话由学生先说出来。
+            </Text>
+        </Box>
+
+    </Box>
+
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 24 }}>
+        <Box style={{ flex: 1, background: '#3E4E5D', padding: '18px 24px', borderRadius: 4 }}>
+            <Text style={{ fontSize: 20, color: '#F4F9FB', lineHeight: 1.5 }}>
+                三次岔口最后都汇到同一个问题：你这一投，是在猜，还是在算？
+            </Text>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>教学流程图 · 教师用</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>02 / 02</Text>
+    </Box>
+
+</Slide>

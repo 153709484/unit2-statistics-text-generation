@@ -1,0 +1,83 @@
+// 05 流程页 · 步骤链（四拍循环）
+// blocks: [标题] [四步链 y290-500] [结论条 y560-620]
+// decor: 主色细线 × 贯穿四步（语义：句子推进）/ 编号圆点 × 4（内容）
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 20 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>二 ｜ 自主尝试：先记住规则</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>浏览器打开学生端，不用注册</Text>
+    </Box>
+
+    <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        现在，把同一件事交给屏幕
+    </Text>
+
+    <Box style={{ position: 'relative', flex: 1, justifyContent: 'center' }}>
+
+        <Box style={{ position: 'absolute', left: 90, top: 76, width: 980, height: 1, background: '#D2DFE4', zIndex: 0 }} />
+
+        <Box style={{ flexDirection: 'row', gap: 30, zIndex: 1 }}>
+
+            <Box style={{ width: 260, flexDirection: 'column', alignItems: 'center' }}>
+                <Box style={{ width: 56, height: 56, borderRadius: 28, background: '#3E4E5D', alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 24, color: '#F4F9FB', fontWeight: 'bold' }}>1</Text>
+                </Box>
+                <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1B242D', marginTop: 24, textAlign: 'center' }}>
+                    悬停看一眼
+                </Text>
+                <Text style={{ fontSize: 20, color: '#5B7288', lineHeight: 1.6, marginTop: 12, textAlign: 'center' }}>
+                    这个字后面跟过几次、排第几
+                </Text>
+            </Box>
+
+            <Box style={{ width: 260, flexDirection: 'column', alignItems: 'center' }}>
+                <Box style={{ width: 56, height: 56, borderRadius: 28, background: '#3E4E5D', alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 24, color: '#F4F9FB', fontWeight: 'bold' }}>2</Text>
+                </Box>
+                <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1B242D', marginTop: 24, textAlign: 'center' }}>
+                    投一票
+                </Text>
+                <Text style={{ fontSize: 20, color: '#5B7288', lineHeight: 1.6, marginTop: 12, textAlign: 'center' }}>
+                    投你觉得最顺的，开奖前还能改
+                </Text>
+            </Box>
+
+            <Box style={{ width: 260, flexDirection: 'column', alignItems: 'center' }}>
+                <Box style={{ width: 56, height: 56, borderRadius: 28, background: '#78626E', alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 24, color: '#F4F9FB', fontWeight: 'bold' }}>3</Text>
+                </Box>
+                <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1B242D', marginTop: 24, textAlign: 'center' }}>
+                    落屏
+                </Text>
+                <Text style={{ fontSize: 20, color: '#5B7288', lineHeight: 1.6, marginTop: 12, textAlign: 'center' }}>
+                    票最多的那个字，被写进句子
+                </Text>
+            </Box>
+
+            <Box style={{ width: 260, flexDirection: 'column', alignItems: 'center' }}>
+                <Box style={{ width: 56, height: 56, borderRadius: 28, background: '#3E4E5D', alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 24, color: '#F4F9FB', fontWeight: 'bold' }}>4</Text>
+                </Box>
+                <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1B242D', marginTop: 24, textAlign: 'center' }}>
+                    接着来
+                </Text>
+                <Text style={{ fontSize: 20, color: '#5B7288', lineHeight: 1.6, marginTop: 12, textAlign: 'center' }}>
+                    用刚落的字，再猜下一个
+                </Text>
+            </Box>
+
+        </Box>
+    </Box>
+
+    <Box style={{ background: '#DDEFF6', padding: '18px 24px', marginBottom: 40, borderRadius: 4 }}>
+        <Text style={{ fontSize: 22, color: '#1B242D', lineHeight: 1.5 }}>
+            一句话，一个字一个字地长；每一个字，都是全班投出来的。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>06 / 17</Text>
+    </Box>
+
+</Slide>

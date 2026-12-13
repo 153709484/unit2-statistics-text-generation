@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="docx-page-size" content="A4">
+<title>《统计与文本生成》教学设计</title>
+<style>
+:root {
+  --ff-body: "SimSun", "宋体", serif;
+  --ff-heading: "SimHei", "黑体", sans-serif;
+  --ff-mono: "SimSun", "宋体", monospace;
+  --fs-title: 20pt;
+  --fs-subtitle: 12pt;
+  --fs-h1: 14pt;
+  --fs-h2: 12.5pt;
+  --fs-body: 12pt;
+  --fs-table: 10.5pt;
+  --fs-small: 10.5pt;
+  --fs-flow-num: 8.5pt;
+  --fs-flow-name: 10pt;
+  --fs-flow-fact: 9pt;
+  --fs-note: 9.5pt;
+  --lh-body: 1.6;
+  --lh-heading: 1.35;
+  --fw-bold: 700;
+  --fw-normal: 400;
+  --color-primary: #1B4B7A;
+  --color-text: #1A1A1A;
+  --color-muted: #5A6570;
+  --color-border: #B9C4CF;
+  --color-bg: #F2F5F8;
+  --color-head-bg: #E4EBF2;
+  --color-flow-say: #F5F1E8;
+  --spacing-paragraph: 0.55em;
+  --spacing-section: 1.5em;
+  --spacing-block: 0.8em;
+  --spacing-cell: 4pt;
+  --page-content-width: 16.4cm;
+  --margin-page: 2.2cm;
+}
+@page {
+  margin: var(--margin-page);
+  @bottom-center { content: counter(page); }
+}
+body {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+  max-width: var(--page-content-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+p.doc-title {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-title);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  margin: 0 0 var(--spacing-block) 0;
+  line-height: var(--lh-heading);
+}
+p.doc-subtitle {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-subtitle);
+  font-weight: var(--fw-normal);
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  margin: 0 0 var(--spacing-section) 0;
+}
+h1 {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-indent: 0;
+  text-align: left;
+  margin: var(--spacing-section) 0 var(--spacing-block) 0;
+  line-height: var(--lh-heading);
+}
+p {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  text-indent: 2em;
+  text-align: justify;
+  margin: 0 0 var(--spacing-paragraph) 0;
+  line-height: var(--lh-body);
+}
+ul, ol {
+  margin: 0 0 var(--spacing-block) 0;
+  padding-left: 1.6em;
+}
+li {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  text-align: left;
+  margin-bottom: var(--spacing-paragraph);
+  line-height: var(--lh-body);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 var(--spacing-block) 0;
+}
+caption {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  text-align: left;
+  margin-bottom: var(--spacing-cell);
+}
+th {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-table);
+  font-weight: var(--fw-bold);
+  color: var(--color-text);
+  background: var(--color-head-bg);
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-cell);
+  text-align: left;
+  line-height: var(--lh-body);
+}
+td {
+  font-family: var(--ff-body);
+  font-size: var(--fs-table);
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-cell);
+  text-align: left;
+  vertical-align: top;
+  line-height: var(--lh-body);
+}
+p.cell {
+  font-size: var(--fs-table);
+  text-indent: 0;
+  text-align: left;
+  margin: 0;
+  line-height: var(--lh-body);
+}
+p.board {
+  font-family: var(--ff-mono);
+  font-size: var(--fs-small);
+  text-indent: 0;
+  text-align: left;
+  margin: 0;
+  line-height: 1.5;
+}
+td.board-cell {
+  background: var(--color-bg);
+  padding: var(--spacing-block);
+}
+td.key {
+  font-family: var(--ff-heading);
+  font-weight: var(--fw-bold);
+  background: var(--color-head-bg);
+}
+table.flow {
+  margin: var(--spacing-block) 0 var(--spacing-cell) 0;
+}
+td.f-say {
+  vertical-align: top;
+  padding: 6pt 3pt;
+  width: 16.6%;
+  background: var(--color-flow-say);
+}
+td.f-do {
+  vertical-align: top;
+  padding: 6pt 3pt;
+  width: 16.6%;
+  background: var(--color-head-bg);
+}
+p.fnum {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-flow-num);
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  margin: 0;
+}
+p.fname {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-flow-name);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  margin: 2pt 0 3pt 0;
+  line-height: 1.3;
+}
+p.fact {
+  font-size: var(--fs-flow-fact);
+  color: var(--color-text);
+  text-align: center;
+  text-indent: 0;
+  margin: 0;
+  line-height: 1.35;
+}
+p.note {
+  font-size: var(--fs-note);
+  color: var(--color-muted);
+  text-indent: 0;
+  text-align: left;
+  margin: 0 0 var(--spacing-block) 0;
+  line-height: 1.5;
+}
+</style>
+</head>
+<body>
+
+<p class="doc-title">《统计与文本生成》教学设计</p>
+<p class="doc-subtitle">八年级 · 第二单元第 6 课　跟全班一起，把一句话接下去</p>
+
+<h1>一、基本信息</h1>
+<table>
+<tbody>
+<tr><td class="key" style="width:18%">学科</td><td style="width:32%">信息科技</td><td class="key" style="width:18%">年级</td><td>八年级</td></tr>
+<tr><td class="key">教材</td><td colspan="3">《义务教育信息科技教学指南 人工智能与智慧社会 人工智能专册》第二单元第 6 课</td></tr>
+<tr><td class="key">课时</td><td>1 课时（45 分钟）</td><td class="key">课型</td><td>新授 + 实践活动课</td></tr>
+<tr><td class="key">教学环境</td><td colspan="3">信息科技实验室；教师机投屏；学生每人一台手机或平板，与教师机处于同一局域网，扫码进入课堂投票程序</td></tr>
+</tbody>
+</table>
+
+<h1>二、教学流程概览</h1>
+<p>全课六个环节，两次投票、两次说话，最后收在概念上。学生手里只有一张学案，屏幕上只有一个正在长大的句子。</p>
+
+<table>
+<caption>图 1　本课流程一览（45 分钟）</caption>
+<tbody>
+<tr>
+<td class="f-say"><p class="fnum">5′</p><p class="fname">导入<br>先不用手机</p><p class="fact">黑板一个「山」<br>举手画正字</p></td>
+<td class="f-do"><p class="fnum">8′</p><p class="fname">第一轮<br>凭感觉投</p><p class="fact">不发任何表<br>让他们错一次</p></td>
+<td class="f-say"><p class="fnum">4′</p><p class="fname">看两条线</p><p class="fact">票数 vs 概率<br>同不同一条线</p></td>
+<td class="f-do"><p class="fnum">8′</p><p class="fname">第二轮<br>先看再投</p><p class="fact">投最大的准赢<br>你是在猜还是算</p></td>
+<td class="f-say"><p class="fnum">12′</p><p class="fname">对名字</p><p class="fact">十条自检<br>抄下最像的那条</p></td>
+<td class="f-say"><p class="fnum">8′</p><p class="fname">揭底</p><p class="fact">机器就是你们<br>接得对 ≠ 懂</p></td>
+</tr>
+</tbody>
+</table>
+
+<p class="note">每一次投票都是一个三拍循环：<strong>押注</strong>（悬停看共现次数与排名，可改投）→ <strong>开奖</strong>（饼图看票型、条形图看票数与概率并排，猜中的手机放烟花）→ <strong>不服</strong>（差一票的人心里那句「凭什么不是我想的」，留给下一段讨论）。深色底为操作环节，浅色底为说话与书写环节。</p>
+
+<h1>三、课标依据与单元定位</h1>
+<p>本课落实《义务教育信息科技课程标准（2022 年版 2025 年修订）》「人工智能与智慧社会」模块：</p>
+<ul>
+<li>内容要求（2）：通过分析典型的人工智能应用场景，了解人工智能的基本特征及所依赖的<strong>数据、算法和算力</strong>三大技术基础。</li>
+<li>内容要求（3）：通过对比不同的人工智能应用场景，初步了解人工智能中的<strong>搜索、推理、预测和机器学习</strong>等不同实现方式。</li>
+</ul>
+<p><strong>单元定位</strong>：本单元四课构成「机器如何读写文本」的链条——第 5 课<strong>切</strong>（词与分词，把句子切成机器能处理的单位）、第 6 课<strong>猜</strong>（统计相邻共现，预测下一个字）、第 7 课<strong>懂</strong>（语义编码，让机器知道「明月」与「玉盘」相近）、第 8 课<strong>看</strong>（注意力机制，捕捉更远距离的关联）。单元大概念为：<strong>机器「写」文本，是把语言变成可计算的数据，再依据统计与概率预测下一个单位。</strong>本课时处于链条第二环，承接「单位」，为「语义」埋伏笔。</p>
+<p><strong>两处取舍</strong>（须在教研说明中交代）：</p>
+<ul>
+<li><strong>纸笔统计改为程序呈现。</strong>教材活动 1 要求用纸笔统计相邻出现次数得到诗句，需小组分工约占 10 分钟。本课把这一步交给程序即时呈现——学生悬停即可看到某个字的「共现 12 次、概率 6%、排第 3」。省下的时间用于第五环节的概念建构。教材表 6.1 的全表统计改为课后作业，知识不丢。理由：原设计与后续投票操作脱节，学生数完表却用不上。</li>
+<li><strong>单机软件改为全班投票。</strong>教材使用《古诗生成器》单机软件，本课替换为全班共同投票生成，使「票数即班级概率分布」直接可见，学生亲手跑一遍自己的模型而非围观软件。</li>
+</ul>
+
+<h1>四、学情分析</h1>
+<p>八年级学生已学过数据与编码，能理解「统计次数」的含义，也用过生成式人工智能，容易把「机器会写诗」误认为「机器懂诗」。他们对概率的数学表达尚不熟练，本册关于向量的知识要到第 7 课才涉及；但「票数越多越可能」的生活经验充分，这是本课把次数转为概率的天然脚手架。</p>
+<p>另一处学情要正视：学生投完票就能看到屏幕上某个字的概率与排名，因此很容易按「哪个字大就投哪个」作答，且两三轮内必然自己发现这一规律。本课不回避这一点，而是把它当作教学契机——学生发现必胜策略之时，正是他不知不觉在按统计规律办事之时。</p>
+
+<h1>五、教学目标</h1>
+<ol>
+<li>通过在课堂投票程序中一轮一轮为下一个字投票，能用自己的话说出「前文会影响后文，因此可以根据前文预测下一个字」，并指出词云中字号大小与该字被选中的可能性之间的关系。</li>
+<li>能读懂投屏上的票型图与概率，说出「票数最多的字就是这次输出」，并辨明那些百分比是程序算出来的（归一化），不是自己算的。</li>
+<li>能把本课亲手做过的动作对上课本已给出的概念（相邻字词共同出现的次数、归一化、由前文预测后文、自回归模型、共现表多数为 0），并据此说明「这一节课我在数，不在算」——初步认识统计模型能接对字但并不理解意义。</li>
+</ol>
+<p><strong>教学重点</strong>：由前文预测后文；共现次数与预测结果之间的对应关系。</p>
+<p><strong>教学难点</strong>：区分「票数多所以更可能」与「意思上更合理」；把自己的行为对上概念名称。</p>
+
+<h1>六、教学准备</h1>
+<ol>
+<li><strong>教师</strong>：启动课堂投票程序，语料选「课本表 6.1 古诗」，主持页与投屏页各开一个窗口；课前先试投两轮，据结果确定起始字（见第十一节第 2 条）；打印学案每人一张。</li>
+<li><strong>学生</strong>：手机或平板，与教师机同一局域网，扫码进入；学案、笔。</li>
+<li><strong>不需要</strong>：语料卡、小组分工牌、共现统计表。纸笔统计已取消。</li>
+</ol>
+
+<h1>七、教学过程</h1>
+<table>
+<caption>表 1　教学过程（学生活动为主体，四栏对应）</caption>
+<thead>
+<tr>
+<th style="width:16%">环节（时间）</th>
+<th style="width:37%">学生活动</th>
+<th style="width:26%">教师支持</th>
+<th style="width:21%">评价证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p class="cell">一、导入：先不用手机（5′）</p></td>
+<td><p class="cell">看黑板上出现的起始字「山」，脱口说出自己想接的那个字；举手统计哪个字想到的人最多，看教师画正字。</p></td>
+<td><p class="cell">板书起始字，画正字；只追问一句「你为什么想到它」；点出「刚才我们也做了一次统计，只是没把它写下来」。</p></td>
+<td><p class="cell">参与度；口头依据是否指向「山后面常跟深、水」</p></td>
+</tr>
+<tr>
+<td><p class="cell">二、第一轮：凭感觉投（8′）</p></td>
+<td><p class="cell">扫码进入，起始字「山」。悬停看候选字的共现次数与排名，投票，可改投；落屏后看自己中没中（中了手机上有烟花）。在学案第 5～9 题记三笔。</p></td>
+<td><p class="cell"><strong>不发任何表。</strong>只说「先别管为什么，投你觉得最顺的」；落屏前留 10 秒「最后改投机会」；落屏后只报一句「这轮 X 人中」。<strong>不解释，让他们错一次。</strong></p></td>
+<td><p class="cell">学案第 5～9 题；改投栏是否填写；能否说出当时凭什么投</p></td>
+</tr>
+<tr>
+<td><p class="cell">三、看一眼大屏：两条线（4′）</p></td>
+<td><p class="cell">对照投屏左边的饼图（全班谁得了多少票）与右边的条形图（票数对着程序给出的概率），判断两者是否重合，填学案第 10、11 题。</p></td>
+<td><p class="cell">追问「我们投的和它算的，是一条线吗」；不给结论，只让学生看见「多数时候重合，有时分开」。首次出现未出现的灰字时点一句「这些字程序没见过」。</p></td>
+<td><p class="cell">学案第 10、11 题；能否看出票数与概率同源但不同物</p></td>
+</tr>
+<tr>
+<td><p class="cell">四、第二轮：先看再投（8′）</p></td>
+<td><p class="cell">投之前先看词云里哪个字最大，再投；落屏后对照。学案第 12～16 题，第 16 题回答「我刚才那一投，是在猜，还是在算」。</p></td>
+<td><p class="cell">观察这一轮中奖率的变化；抛出全课枢纽一问：「你是不是发现，投最大的那个中的机会更大？那你这一投，是在猜，还是在算？」把学生说出的词写在黑板侧栏。</p></td>
+<td><p class="cell">学案第 12～16 题；能否答出「在算」，并说清「算」的依据是什么</p></td>
+</tr>
+<tr>
+<td><p class="cell">五、把动作对上名字（12′）</p></td>
+<td><p class="cell">逐条读学案上十条「概念在课堂上的样子」，各自作答；第 17 题挑一条最像自己刚才做的事，把名字抄下来；第 18 题挑一条最不像的，说理由。</p></td>
+<td><p class="cell"><strong>先不发名词表，让学生自己读、自己选。</strong>巡视记录「最像」集中在哪几条；再逐条点破，把学生抄下的名字与课本第 6 课、第 12 课的原文对上；特别指出「归一化是程序替我们做的」。</p></td>
+<td><p class="cell">学案第 17、18 题；能否把「数一数」对到「相邻字词共同出现的次数」</p></td>
+</tr>
+<tr>
+<td><p class="cell">六、最后一句：揭底（8′）</p></td>
+<td><p class="cell">听教师揭底；回答第 19 题——「它到底是猜对了，还是懂了」，并写出判断理由。</p></td>
+<td><p class="cell">点破「刚才那个一直在接字的机器就是你们，一人一票，票数最多的字就是它的输出，它不在屏幕里，它坐在这个教室里」；再补一句「它没有在学习，语料一个字都没变」；收束到「接得对，不等于懂」。</p></td>
+<td><p class="cell">第 19 题的判断与理由是否指向「统计」而非「理解」</p></td>
+</tr>
+</tbody>
+</table>
+
+<h1>八、板书设计</h1>
+<table>
+<tbody>
+<tr>
+<td class="board-cell">
+<p class="board">　　　　　　　　统计与文本生成</p>
+<p class="board">&nbsp;</p>
+<p class="board">　前文　→　影响　→　后文　　　　票数最多的字 → 它的输出</p>
+<p class="board">　山 → 深(1)　声(1)　　　　　　　你们 = 那个生成器</p>
+<p class="board">&nbsp;</p>
+<p class="board">　　　　　　　会 接 字　≠　懂</p>
+<p class="board">&nbsp;</p>
+<p class="board">　［侧栏，随学生发言写］　数　　算　　顺　　最大　　没见过</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<h1>九、分层作业</h1>
+<table>
+<thead>
+<tr><th style="width:20%">层次</th><th>任务</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><p class="cell">基础（必做）</p></td>
+<td><p class="cell">把学案第 17 题抄下的那个名字，用自己的话解释一遍，不超过三句。不许照抄课本原句。</p></td>
+</tr>
+<tr>
+<td><p class="cell">进阶（选做）</p></td>
+<td><p class="cell">换一个起始字（如「月」），先写下你猜它会接哪个字、依据是什么，回家用程序验一次，记录猜中没有，并说明差在哪里。</p></td>
+</tr>
+<tr>
+<td><p class="cell">挑战（选做）</p></td>
+<td><p class="cell">回想课上哪一次接得妙、哪一次接不上，各写一句：妙在哪里，断在哪里。</p></td>
+</tr>
+</tbody>
+</table>
+
+<h1>十、评价量表</h1>
+<table>
+<thead>
+<tr><th style="width:20%">维度</th><th style="width:27%">★★★（优秀）</th><th style="width:27%">★★（合格）</th><th>★（待努力）</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><p class="cell">依据意识</p></td>
+<td><p class="cell">能说出「因为它后面常跟某个字」，并指出这个依据来自语料</p></td>
+<td><p class="cell">能说出「它看着最大」</p></td>
+<td><p class="cell">只能说「觉得顺」，说不出来由</p></td>
+</tr>
+<tr>
+<td><p class="cell">概念对号</p></td>
+<td><p class="cell">能抄对名字，并指出哪一条最不像、为什么</p></td>
+<td><p class="cell">能抄对名字，解释略有偏差</p></td>
+<td><p class="cell">抄错名字或空着</p></td>
+</tr>
+<tr>
+<td><p class="cell">判断力</p></td>
+<td><p class="cell">能说清「它接得对，但它不懂」，并举出证据</p></td>
+<td><p class="cell">能选出「猜对了」，理由较笼统</p></td>
+<td><p class="cell">认为接得对就是懂了</p></td>
+</tr>
+</tbody>
+</table>
+
+<h1>十一、教学反思预设</h1>
+<ol>
+<li><strong>最大的风险是教师忍不住提前给名词。</strong>第五环节必须让学生先自己读、自己抄，教师只在最后点破。一旦提前发名词表或先讲概念，这节课就退化成「讲概念 + 做个活动」，学生手里那张纸也就白填了。</li>
+<li><strong>第二个风险是票数一边倒。</strong>学生两三轮内就会发现「投最大的准赢」，此后全班都投同一个字，悬念消失、气氛塌下来。应对：从第三轮起换一个「学生有话可说、语料里却没有」的起始字，让全班的票集中到程序不认识的字上，看它最后落哪个——那一刻的分歧最有价值，也是全课唯一能让机器「露怯」的机会。这一步须课前试投确认，不能靠临场运气。</li>
+<li><strong>删掉纸笔统计后，「这些次数从哪来」会悬空。</strong>要在学生第一次悬停时点一句：「你看到的这个 12 次，是程序把那份语料数了一遍。」一句话即可，不必展开。</li>
+<li><strong>若时间紧</strong>，可压缩第三环节（两条线对照），但第五环节不能砍——那是本课唯一发生概念建构的地方，砍了只剩游戏。</li>
+</ol>
+
+</body>
+</html>

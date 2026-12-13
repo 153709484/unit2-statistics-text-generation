@@ -1,0 +1,108 @@
+// 07 数据页 · 上结论条 + 下双栏（成对条形图 / 解读）
+// blocks: [结论条 y110-165] [左图 60-660] [右解读 720-1180]
+// decor: 辅底条 × 结论 / 空心条（语义：机器数出来的）
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 16 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>三 ｜ 对比分析：两条线</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>学案第 10 ～ 11 题</Text>
+    </Box>
+
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        票数和概率，是同源的两条线
+    </Text>
+
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 28, marginTop: 20 }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <Box style={{ width: 22, height: 12, background: '#3E4E5D' }} />
+            <Text style={{ fontSize: 16, color: '#3E4E5D' }}>全班票数</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <Box style={{ width: 22, height: 12, background: '#DDEFF6', border: '1px solid #5B7288' }} />
+            <Text style={{ fontSize: 16, color: '#3E4E5D' }}>语料统计概率</Text>
+        </Box>
+        <Text style={{ fontSize: 16, color: '#5B7288' }}>落屏落在「深」——两条线最高的那一个字</Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', flex: 1, gap: 60, marginTop: 24 }}>
+
+        <Box style={{ width: 600, flexDirection: 'column', justifyContent: 'center', gap: 22 }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ width: 44, fontSize: 32, color: '#1B242D', fontFamily: '"华文楷体", "KaiTi", serif' }}>深</Text>
+                <Box style={{ flexDirection: 'column', gap: 6 }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                        <Box style={{ width: 320, height: 20, background: '#3E4E5D' }} />
+                        <Text style={{ fontSize: 16, color: '#3E4E5D' }}>40%</Text>
+                    </Box>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                        <Box style={{ width: 320, height: 20, background: '#DDEFF6', border: '1px solid #5B7288' }} />
+                        <Text style={{ fontSize: 16, color: '#5B7288' }}>40%</Text>
+                    </Box>
+                </Box>
+            </Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ width: 44, fontSize: 32, color: '#1B242D', fontFamily: '"华文楷体", "KaiTi", serif' }}>声</Text>
+                <Box style={{ flexDirection: 'column', gap: 6 }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                        <Box style={{ width: 216, height: 20, background: '#3E4E5D' }} />
+                        <Text style={{ fontSize: 16, color: '#3E4E5D' }}>27%</Text>
+                    </Box>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                        <Box style={{ width: 216, height: 20, background: '#DDEFF6', border: '1px solid #5B7288' }} />
+                        <Text style={{ fontSize: 16, color: '#5B7288' }}>27%</Text>
+                    </Box>
+                </Box>
+            </Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ width: 44, fontSize: 32, color: '#1B242D', fontFamily: '"华文楷体", "KaiTi", serif' }}>水</Text>
+                <Box style={{ flexDirection: 'column', gap: 6 }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                        <Box style={{ width: 136, height: 20, background: '#3E4E5D' }} />
+                        <Text style={{ fontSize: 16, color: '#3E4E5D' }}>17%</Text>
+                    </Box>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                        <Box style={{ width: 136, height: 20, background: '#DDEFF6', border: '1px solid #5B7288' }} />
+                        <Text style={{ fontSize: 16, color: '#5B7288' }}>17%</Text>
+                    </Box>
+                </Box>
+            </Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ width: 44, fontSize: 32, color: '#78626E', fontFamily: '"华文楷体", "KaiTi", serif' }}>远</Text>
+                <Box style={{ flexDirection: 'column', gap: 6 }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                        <Box style={{ width: 80, height: 20, background: '#3E4E5D' }} />
+                        <Text style={{ fontSize: 16, color: '#3E4E5D' }}>10%</Text>
+                    </Box>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                        <Box style={{ width: 24, height: 20, background: '#DDEFF6', border: '1px solid #5B7288' }} />
+                        <Text style={{ fontSize: 16, color: '#78626E', fontWeight: 'bold' }}>3%</Text>
+                    </Box>
+                </Box>
+            </Box>
+            <Text style={{ fontSize: 16, color: '#5B7288' }}>示意数据：一个班的投票结果对照同一份语料</Text>
+        </Box>
+
+        <Box style={{ width: 500, flexDirection: 'column', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 22, color: '#1B242D', lineHeight: 1.7, fontWeight: 'bold' }}>
+                多数时候，两条线一起往上走
+            </Text>
+            <Text style={{ fontSize: 20, color: '#3E4E5D', lineHeight: 1.7, marginTop: 12 }}>
+                因为它们是同一件事的两种写法：一边是你们投出来的，一边是程序把语料数一遍算出来的。
+            </Text>
+            <Box style={{ height: 1, background: '#D2DFE4', marginTop: 24, marginBottom: 20 }} />
+            <Text style={{ fontSize: 22, color: '#1B242D', lineHeight: 1.7, fontWeight: 'bold' }}>
+                但对不上的那一个，最有意思
+            </Text>
+            <Text style={{ fontSize: 20, color: '#3E4E5D', lineHeight: 1.7, marginTop: 12 }}>
+                「远」有 10% 的票，概率却只有 3%——有人想投它，可语料里「山」后面很少跟它。
+            </Text>
+        </Box>
+
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>08 / 17</Text>
+    </Box>
+
+</Slide>

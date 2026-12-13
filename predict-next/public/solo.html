@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>自己造一句 · 单机练习</title>
+<link rel="stylesheet" href="/css/solo.css" />
+</head>
+<body>
+<div class="solo">
+  <header class="solo-head">
+    <h1>自己造一句</h1>
+    <p class="sub">单机练习：你给词打分，机器按分数接下一个词。不用登录，不影响课堂投票。</p>
+    <a class="back" href="/student">← 回到课堂</a>
+  </header>
+
+  <section class="bar">
+    <label>语料
+      <select id="corpusSel"></select>
+    </label>
+    <label>起始词
+      <input id="startWord" type="text" maxlength="8" />
+    </label>
+    <button class="btn ghost" id="btnRestart">重来</button>
+  </section>
+
+  <section class="sentence-wrap">
+    <div class="sentence" id="sentence">—</div>
+    <div class="hint" id="hint">从下面的候选里挑一个词，再给它打分。</div>
+  </section>
+
+  <section class="level">
+    <span>这个词有多重要：</span>
+    <button class="lv" data-lv="1">低</button>
+    <button class="lv on" data-lv="2">中</button>
+    <button class="lv" data-lv="3">高</button>
+    <span class="lv-tip">越高，跟它搭得上话的词，下一轮越容易被选中</span>
+  </section>
+
+  <section class="cloudwrap">
+    <div class="cloud" id="cloud"></div>
+    <div class="cloud-tip">点词云里的词，就是给机器挑下一个词</div>
+  </section>
+
+  <section class="pending" id="pending">
+    <span class="p-text">机器想接 <b id="picked">—</b></span>
+    <button class="btn ok" id="btnConfirm">确认落屏</button>
+    <button class="btn ghost" id="btnReroll">换一个</button>
+  </section>
+
+  <section class="note" id="note"></section>
+
+  <footer class="solo-foot">
+    <span>语料里没出现过的词，机器不会用；句子太长也会停——它只会接着前面的话往下猜。</span>
+  </footer>
+</div>
+<script src="/js/layout.js"></script>
+<script src="/js/cloud.js"></script>
+<script src="/js/solo.js"></script>
+</body>
+</html>

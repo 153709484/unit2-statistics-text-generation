@@ -1,0 +1,38 @@
+// 02 引题页 · 驱动问题（hero，答案不在本页）
+// blocks: [问题组 居中] ; decor: 辅底弧块 × 右下 / 细线圈 × 左上 / 问号字 × 右上
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{
+        position: 'absolute', left: -180, top: 330, width: 620, height: 620,
+        background: '#DDEFF6', borderRadius: '50%', zIndex: 0,
+    }} />
+    <Box style={{
+        position: 'absolute', right: 40, top: 40, width: 240, height: 240,
+        border: '1px solid #D2DFE4', borderRadius: '50%', zIndex: 0,
+    }} />
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', zIndex: 1 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>起 ｜ 今天只有一个问题</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>40 分钟以后，学案第 12 题</Text>
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', zIndex: 1 }}>
+        <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.4, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+            机器替我们接出来的字，
+            <br />
+            <span style={{ color: '#3E4E5D' }}>是猜对了，还是懂了？</span>
+        </Text>
+        <Box style={{ width: 96, height: 4, background: '#78626E', marginTop: 36, marginBottom: 28 }} />
+        <Text style={{ fontSize: 24, color: '#5B7288', lineHeight: 1.7 }}>
+            先别急着回答。
+            <br />
+            等一下你会一轮一轮地投票，然后用自己的票，回答它。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>02 / 17</Text>
+    </Box>
+
+</Slide>

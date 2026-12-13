@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f2f5fb" />
+  <title>预测下一个字 · 学生端</title>
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/student.css" />
+</head>
+<body>
+  <div class="st-app" id="app">
+    <header class="st-head">
+      <div class="st-round"><span class="dot"></span><span id="roundLabel">连接中…</span></div>
+      <div class="st-meta">
+        <span class="chip gray" id="phaseChip">—</span>
+        <span class="chip gray" id="votedChip">0 人已投</span>
+        <span class="chip" id="meChip" title="点击可改昵称">同学</span>
+        <span class="chip mode" id="modeChip" title="由老师控制">全句：关</span>
+      </div>
+    </header>
+
+    <div class="st-sentence" id="sentence"><span class="ph">等待老师选起始字…</span></div>
+
+
+    <div class="st-cloud" id="cloud"></div>
+
+    <div class="st-hint" id="hint">点击词云里的字，为下一个字投票</div>
+
+    <aside class="mag" id="mag">
+      <div class="mag-big" id="magChar">?</div>
+      <div class="mag-stat" id="magStat"></div>
+      <div class="mag-tip">点一下 = <b>投票</b></div>
+    </aside>
+
+    <div class="ov hidden" id="ov"></div>
+  </div>
+
+  <script src="/js/layout.js"></script>
+  <script src="/js/cloud.js"></script>
+  <script src="/js/fireworks.js"></script>
+  <script src="/js/sse.js"></script>
+  <script src="/js/student.js"></script>
+</body>
+</html>

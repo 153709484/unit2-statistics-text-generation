@@ -1,0 +1,152 @@
+// 01 教学流程全景：时间主干（教师用）
+// blocks: [页眉] [时间轴 6 节点] [三行对照表] [结论条]
+// decor: 主色细线 × 时间轴（语义：推进）/ 辅底 × 结论条
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 14 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>八年级信息科技 · 第 6 课《统计与文本生成》｜教学流程全景</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>40 分钟 · 两次投票 · 两次说话</Text>
+    </Box>
+
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        四十五分钟，六段，每段只做一件事
+    </Text>
+
+    <Box style={{ position: 'relative', marginTop: 34, height: 128 }}>
+        <Box style={{ position: 'absolute', left: 60, top: 22, width: 1040, height: 1, background: '#D2DFE4' }} />
+        <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+            <Box style={{ width: 150, flexDirection: 'column', alignItems: 'center' }}>
+                <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#3E4E5D', alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 16, color: '#F4F9FB', fontWeight: 'bold' }}>3′30″</Text>
+                </Box>
+                <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#1B242D', marginTop: 14, textAlign: 'center' }}>情境导入</Text>
+                <Text style={{ fontSize: 16, color: '#5B7288', marginTop: 6, textAlign: 'center' }}>说怪现象、猜原因</Text>
+            </Box>
+            <Box style={{ width: 150, flexDirection: 'column', alignItems: 'center' }}>
+                <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#3E4E5D', alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 16, color: '#F4F9FB', fontWeight: 'bold' }}>5′30″</Text>
+                </Box>
+                <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#1B242D', marginTop: 14, textAlign: 'center' }}>自主尝试</Text>
+                <Text style={{ fontSize: 16, color: '#5B7288', marginTop: 6, textAlign: 'center' }}>凭感觉投一票</Text>
+            </Box>
+            <Box style={{ width: 150, flexDirection: 'column', alignItems: 'center' }}>
+                <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#3E4E5D', alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 16, color: '#F4F9FB', fontWeight: 'bold' }}>4′</Text>
+                </Box>
+                <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#1B242D', marginTop: 14, textAlign: 'center' }}>对比分析</Text>
+                <Text style={{ fontSize: 16, color: '#5B7288', marginTop: 6, textAlign: 'center' }}>票数 vs 概率</Text>
+            </Box>
+            <Box style={{ width: 150, flexDirection: 'column', alignItems: 'center' }}>
+                <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#78626E', alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 16, color: '#F4F9FB', fontWeight: 'bold' }}>8′</Text>
+                </Box>
+                <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#1B242D', marginTop: 14, textAlign: 'center' }}>迁移应用</Text>
+                <Text style={{ fontSize: 16, color: '#5B7288', marginTop: 6, textAlign: 'center' }}>先看再投</Text>
+            </Box>
+            <Box style={{ width: 150, flexDirection: 'column', alignItems: 'center' }}>
+                <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#3E4E5D', alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 16, color: '#F4F9FB', fontWeight: 'bold' }}>10′30″</Text>
+                </Box>
+                <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#1B242D', marginTop: 14, textAlign: 'center' }}>归纳建构</Text>
+                <Text style={{ fontSize: 16, color: '#5B7288', marginTop: 6, textAlign: 'center' }}>把动作配上概念</Text>
+            </Box>
+            <Box style={{ width: 150, flexDirection: 'column', alignItems: 'center' }}>
+                <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#78626E', alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 16, color: '#F4F9FB', fontWeight: 'bold' }}>8′30″</Text>
+                </Box>
+                <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#1B242D', marginTop: 14, textAlign: 'center' }}>总结提升</Text>
+                <Text style={{ fontSize: 16, color: '#5B7288', marginTop: 6, textAlign: 'center' }}>机器就是你们</Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 8, alignItems: 'stretch' }}>
+        <Box style={{ width: 104, flexDirection: 'column', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#3E4E5D' }}>学生活动</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#1B242D', lineHeight: 1.5 }}>说两个现象、猜原因</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#1B242D', lineHeight: 1.5 }}>浏览器打开、悬停、投票、改票</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#1B242D', lineHeight: 1.5 }}>对照环图与柱图</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#1B242D', lineHeight: 1.5 }}>挨个悬停看卡片，再投</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#1B242D', lineHeight: 1.5 }}>读十条、抄下词频那条</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#1B242D', lineHeight: 1.5 }}>写第 12 题、分享</Text>
+        </Box>
+    </Box>
+
+    <Box style={{ height: 1, background: '#D2DFE4', marginTop: 14, marginBottom: 14 }} />
+
+    <Box style={{ flexDirection: 'row', gap: 8, alignItems: 'stretch' }}>
+        <Box style={{ width: 104, flexDirection: 'column', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#3E4E5D' }}>屏幕给什么</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#5B7288', lineHeight: 1.5 }}>两行现象 + 一个「山」</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#5B7288', lineHeight: 1.5 }}>词云＋放大镜卡片</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#5B7288', lineHeight: 1.5 }}>票型环图＋概率柱图</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#5B7288', lineHeight: 1.5 }}>句子长一个字</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#5B7288', lineHeight: 1.5 }}>五个名字＋五条"认个脸"</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#5B7288', lineHeight: 1.5 }}>山深水流远</Text>
+        </Box>
+    </Box>
+
+    <Box style={{ height: 1, background: '#D2DFE4', marginTop: 14, marginBottom: 14 }} />
+
+    <Box style={{ flexDirection: 'row', gap: 8, alignItems: 'stretch' }}>
+        <Box style={{ width: 104, flexDirection: 'column', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#3E4E5D' }}>这一段的作用</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#1B242D', lineHeight: 1.5 }}>从怪现象引出追问</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#1B242D', lineHeight: 1.5 }}>允许错一次</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#1B242D', lineHeight: 1.5 }}>看见证据</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#1B242D', lineHeight: 1.5 }}>自己发现规律</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#1B242D', lineHeight: 1.5 }}>先做，后命名</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, color: '#1B242D', lineHeight: 1.5 }}>对象反转</Text>
+        </Box>
+    </Box>
+
+    <Box style={{ flex: 1 }} />
+
+    <Box style={{ background: '#DDEFF6', padding: '16px 22px', borderRadius: 4 }}>
+        <Text style={{ fontSize: 18, color: '#1B242D', lineHeight: 1.5 }}>
+            屏幕上的句子从「山」长到「山深水流远」——句子的长度，就是这节课的进度条。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>教学流程图 · 教师用</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>01 / 02</Text>
+    </Box>
+
+</Slide>

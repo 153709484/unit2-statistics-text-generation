@@ -1,0 +1,50 @@
+// 12 概念页 · 细线表格（后五个名字，只认脸）
+// blocks: [标题] [表格 y150-500] [落点 y520-600]
+// decor: 表头辅底色 / 无额外装饰（内容已满）
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'column', position: 'relative' }}>
+
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 18 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>五 ｜ 归纳建构：还有五个名字</Text>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2 }}>今天只认个脸</Text>
+    </Box>
+
+    <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.25, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+        还有五个名字，今天只认个脸
+    </Text>
+
+    <Table
+        style={{ width: '100%', height: 300, marginTop: 24 }}
+        defaultTextStyle={{ fontSize: 20, textAlign: 'left', color: '#1B242D' }}
+        defaultCellStyle={{
+            border: {
+                left: { width: 0, color: '#F4F9FB' },
+                right: { width: 0, color: '#F4F9FB' },
+                top: { width: 0, color: '#F4F9FB' },
+                bottom: { width: 1, color: '#D2DFE4' },
+            },
+        }}
+        cells={[
+            [
+                { text: '名字', textStyle: { bold: true, color: '#5B7288', fontSize: 18 } },
+                { text: '在课堂上，它是哪件事', textStyle: { bold: true, color: '#5B7288', fontSize: 18 } },
+            ],
+            [{ text: '词频', textStyle: { bold: true, color: '#3E4E5D' } }, '哪个词在这份语料里出现得多，被接上的机会就大'],
+            [{ text: '分词', textStyle: { bold: true, color: '#3E4E5D' } }, '机器先把话切成一个个词，再一个一个处理'],
+            [{ text: '注意力机制', textStyle: { bold: true, color: '#3E4E5D' } }, '前面每个词都称一称，谁重要就多给谁分量（第 8 课）'],
+            [{ text: '神经网络', textStyle: { bold: true, color: '#3E4E5D' } }, '靠一大堆参数现场算出来（第 12 课）'],
+            [{ text: '反向传播', textStyle: { bold: true, color: '#3E4E5D' } }, '错了以后，它自己回头调参数'],
+        ]}
+    />
+
+    <Box style={{ background: '#DDEFF6', padding: '18px 24px', marginTop: 24, borderRadius: 4 }}>
+        <Text style={{ fontSize: 22, color: '#1B242D', lineHeight: 1.6 }}>
+            这五条今天只认个脸。哪一条离你最远，就是下一步可以去的地方。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>13 / 17</Text>
+    </Box>
+
+</Slide>

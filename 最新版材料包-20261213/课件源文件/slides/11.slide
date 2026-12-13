@@ -1,0 +1,53 @@
+// 10 过渡页 · 极简大字
+// blocks: [左文 60-820] [右：五个点列 900-1180]
+// decor: 五个编号圆点 × 右侧（预告五个名字）/ 辅底块 × 右下
+<Slide style={{ background: '#F4F9FB', padding: '60px', flexDirection: 'row', position: 'relative' }}>
+
+    <Box style={{
+        position: 'absolute', right: -160, bottom: -180, width: 620, height: 620,
+        background: '#DDEFF6', borderRadius: '50%', zIndex: 0,
+    }} />
+
+    <Box style={{ width: 760, flexDirection: 'column', justifyContent: 'center', zIndex: 1 }}>
+        <Text style={{ fontSize: 16, color: '#5B7288', letterSpacing: 2, marginBottom: 28 }}>五 ｜ 归纳建构：从动作到名词</Text>
+        <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#1B242D', lineHeight: 1.35, fontFamily: '"腾讯体 W7", "Microsoft YaHei", sans-serif' }}>
+            你刚才做的事，
+            <br />
+            课本上都有名字
+        </Text>
+        <Text style={{ fontSize: 24, color: '#5B7288', lineHeight: 1.75, marginTop: 36 }}>
+            我们一直是先做、后命名。
+            <br />
+            这五个名字，都是你已经做过的事的名字。
+        </Text>
+    </Box>
+
+    <Box style={{ width: 400, flexDirection: 'column', justifyContent: 'center', alignItems: 'flex-end', gap: 18, zIndex: 1 }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <Text style={{ fontSize: 16, color: '#5B7288' }}>相邻字词共同出现的次数</Text>
+            <Box style={{ width: 8, height: 8, borderRadius: 4, background: '#3E4E5D' }} />
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <Text style={{ fontSize: 16, color: '#5B7288' }}>归一化</Text>
+            <Box style={{ width: 8, height: 8, borderRadius: 4, background: '#3E4E5D' }} />
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <Text style={{ fontSize: 16, color: '#5B7288' }}>由前文预测后文</Text>
+            <Box style={{ width: 8, height: 8, borderRadius: 4, background: '#3E4E5D' }} />
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <Text style={{ fontSize: 16, color: '#5B7288' }}>自回归模型</Text>
+            <Box style={{ width: 8, height: 8, borderRadius: 4, background: '#3E4E5D' }} />
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <Text style={{ fontSize: 16, color: '#5B7288' }}>共现表多数为 0</Text>
+            <Box style={{ width: 8, height: 8, borderRadius: 4, background: '#3E4E5D' }} />
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, top: 670, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>统计与文本生成 · 八年级</Text>
+        <Text style={{ fontSize: 14, color: '#5B7288' }}>11 / 17</Text>
+    </Box>
+
+</Slide>
